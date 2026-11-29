@@ -1,0 +1,462 @@
+{
+  "date": "2026-11-29",
+  "repository": "peggie1/shanxi-finance-radar",
+  "result": {
+    "before": 5,
+    "after": 6,
+    "added": 1,
+    "changed": 0,
+    "removed": 0,
+    "excludedOfficialNotices": 2,
+    "excludedOfficialPositionRows": 2,
+    "near7DayKnownDeadlines": 0,
+    "note": "2份公招公告与2个金融职位分别计数；不将博士25人或集团27人、23岗等总数当作本人合格岗位数。"
+  },
+  "added": [
+    {
+      "id": "ccgc-first-bureau-environment-taiyuan-accountant-2027-window-2026",
+      "org": "中煤一局集团有限公司环境分公司",
+      "title": "资产财务部会计（2026届择业期可报，税务专业待确认）",
+      "deadline": "2027-03-31",
+      "match": "可尝试",
+      "flags": [
+        "税务专业认可需确认",
+        "2026择业期未落实工作单位条件需本人符合",
+        "太原实际市区/县乡派驻待确认",
+        "合同法人及补贴适用范围待确认"
+      ],
+      "url": "http://dyktj.ccgc.cn/e/action/ShowInfo.php?classid=110&id=48568"
+    }
+  ],
+  "oldJobsRetained": [
+    {
+      "id": "hechuang-taiyuan-accounting-assistant-open",
+      "url": "https://www.hcfhy.cn/a-job.asp",
+      "status": "retain_no_proven_change",
+      "evidence": "官方会计助理原文仍列财会相关专业、接受优秀应届/实习，含老客户复购维护职责；官网联系地址在太原，但实际工作地点、税务专业及2026应届认可仍需确认。未公布报名截止，不据此认为永久有效。"
+    },
+    {
+      "id": "citcc-shanxi-xiaodian-finance-campus-2027",
+      "url": "https://wejob.chinatelecom.com.cn/wt/TELE/web/index?brandCode=1#/postinquiry?data=eyJwb3N0TmFtZSI6Iui0ouWKoSIsInR5cGUiOiIxIiwiZmlsdGVycyI6eyJ3b3JrQ2l0eSI6IltcIjAvNC80M1wiXSIsInBvc3RUeXBlIjoiIn0sInJlY3J1aXRQcm9qZWN0IjoiIiwicmVjcnVpdFByb2plY3ROYW1lIjoiIn0%3D",
+      "status": "retain_previous_verified_evidence_partial_current_read",
+      "evidence": "今日电信指定官方招聘入口能打开但仅动态壳，未重新读取guestPostId141015具体正文；不把入口可达当重新核全。保留既有2026/2027硕士、太原小店及财务相关专业待确认记录；无明确新截止或撤销证据，不因本次正文不可读删除。"
+    },
+    {
+      "id": "tianyang-taiyuan-tax-firm-assistant-2026",
+      "url": "https://www.tianyangtax.net/callindex/calldetail/",
+      "listUrl": "https://www.tianyangtax.net/call/call05",
+      "status": "retain_no_proven_change",
+      "evidence": "官方职责详情明确税务等相关专业、硕士、2026年毕业及出差要求；当日官网校园主表山西太原税务助理仍2人，详情关联表1人的既有差异仍在，保留原数量警示，不误报缩招。城市具体驻点、县乡出差边界、当前剩余名额待确认。"
+    },
+    {
+      "id": "tianyang-taiyuan-accounting-firm-assistant-2026",
+      "url": "https://www.tianyangtax.net/call/call05",
+      "detailUrl": "https://www.tianyangtax.net/callindex/calldetail/",
+      "status": "retain_no_proven_change",
+      "evidence": "官方主表太原会计助理1人，详细任职条件仍为硕士、计算机/会计学等相关专业、2026应届并适应出差。税务是否认定相关、固定市区驻点仍需确认，不升级为强匹配。"
+    },
+    {
+      "id": "nci-shanxi-linfen-compliance-risk-j16809-campus-open",
+      "url": "https://nci.zhiye.com/zpdetail/621152405?c=-1&d=-1&k=&p=1%5E19&r=",
+      "status": "retain_no_proven_change",
+      "evidence": "官方完整具体职位仍列校园全职若干、临汾、法学金融保险财管等相关专业应届、反洗钱合规风控职责；空白截止日不编造。2026届、税务专业与市区定岗三项未明确，继续备选提示。"
+    }
+  ],
+  "near7DayDeadlines": [],
+  "deadlineCaveat": "旧5条截止未明确，保留null；不等于永久有效或已确认剩余名额。新岗明确2027-03-31截止，不在未来7日内。",
+  "scopeSummary": "交叉检索山西11设区市（太原、晋城优先）的政府人社财政税务审计、国资及单位招聘、银行金融、事务所等官方渠道；11市进入检索不等于逐城单位全量读完。少于10条是按届别、专业、市区、原始来源严格闭环后只有1个新增，不用转载、经验岗或博士岗位凑数。",
+  "rootAudit": {
+    "date": "2026-11-29",
+    "repository": "peggie1/shanxi-finance-radar",
+    "profile": "2026年7月税务硕士，共青团员，晋城户籍，初级会计+CET6；仅山西11个设区市市区/市辖区",
+    "existingReviewed": [
+      {
+        "id": "hechuang-taiyuan-accounting-assistant-open",
+        "url": "https://www.hcfhy.cn/a-job.asp",
+        "status": "retain_no_proven_change",
+        "evidence": "官方会计助理原文仍列财会相关专业、接受优秀应届/实习，含老客户复购维护职责；官网联系地址在太原，但实际工作地点、税务专业及2026应届认可仍需确认。未公布报名截止，不据此认为永久有效。"
+      },
+      {
+        "id": "citcc-shanxi-xiaodian-finance-campus-2027",
+        "url": "https://wejob.chinatelecom.com.cn/wt/TELE/web/index?brandCode=1#/postinquiry?data=eyJwb3N0TmFtZSI6Iui0ouWKoSIsInR5cGUiOiIxIiwiZmlsdGVycyI6eyJ3b3JrQ2l0eSI6IltcIjAvNC80M1wiXSIsInBvc3RUeXBlIjoiIn0sInJlY3J1aXRQcm9qZWN0IjoiIiwicmVjcnVpdFByb2plY3ROYW1lIjoiIn0%3D",
+        "status": "retain_previous_verified_evidence_partial_current_read",
+        "evidence": "今日电信指定官方招聘入口能打开但仅动态壳，未重新读取guestPostId141015具体正文；不把入口可达当重新核全。保留既有2026/2027硕士、太原小店及财务相关专业待确认记录；无明确新截止或撤销证据，不因本次正文不可读删除。"
+      },
+      {
+        "id": "tianyang-taiyuan-tax-firm-assistant-2026",
+        "url": "https://www.tianyangtax.net/callindex/calldetail/",
+        "listUrl": "https://www.tianyangtax.net/call/call05",
+        "status": "retain_no_proven_change",
+        "evidence": "官方职责详情明确税务等相关专业、硕士、2026年毕业及出差要求；当日官网校园主表山西太原税务助理仍2人，详情关联表1人的既有差异仍在，保留原数量警示，不误报缩招。城市具体驻点、县乡出差边界、当前剩余名额待确认。"
+      },
+      {
+        "id": "tianyang-taiyuan-accounting-firm-assistant-2026",
+        "url": "https://www.tianyangtax.net/call/call05",
+        "detailUrl": "https://www.tianyangtax.net/callindex/calldetail/",
+        "status": "retain_no_proven_change",
+        "evidence": "官方主表太原会计助理1人，详细任职条件仍为硕士、计算机/会计学等相关专业、2026应届并适应出差。税务是否认定相关、固定市区驻点仍需确认，不升级为强匹配。"
+      },
+      {
+        "id": "nci-shanxi-linfen-compliance-risk-j16809-campus-open",
+        "url": "https://nci.zhiye.com/zpdetail/621152405?c=-1&d=-1&k=&p=1%5E19&r=",
+        "status": "retain_no_proven_change",
+        "evidence": "官方完整具体职位仍列校园全职若干、临汾、法学金融保险财管等相关专业应届、反洗钱合规风控职责；空白截止日不编造。2026届、税务专业与市区定岗三项未明确，继续备选提示。"
+      }
+    ],
+    "additionalPending": [
+      {
+        "title": "大信会计师事务所太原审计助理线索",
+        "officialPortal": "https://daxincpa.zhiye.com/campus/jobs",
+        "leadUrl": "https://www.shushuqiuzhi.com/article/120869",
+        "reason": "第三方2026校招页提示太原审计助理J10157，但官方动态具体岗位列表本次为空白可读壳，没有完成当期届别、当前具体岗位及市区、期限核验。不以第三方年份或摘要晋级，不入库。"
+      }
+    ],
+    "before": 5,
+    "explicitExpired": [],
+    "policy": "deadline未知保持null，未知条件保持既有警示；没有证据证明关闭不删除，不因为更新日期刷新就声称所有旧岗今日重新完整核验。"
+  },
+  "publicAudit": {
+    "date": "2026-11-29",
+    "profile": {
+      "graduateYear": "2026年7月",
+      "degreeMajor": "税务专业硕士",
+      "politics": "共青团员",
+      "hukou": "晋城",
+      "certificates": "初级会计师、英语六级",
+      "geographicBoundary": "仅山西11个设区市市区或市辖区；不接受县、县级市、乡镇"
+    },
+    "scope": {
+      "oldFile": "outputs/daily-2026-11-29/finance/current-jobs.json",
+      "oldUpdatedAt": "2026-11-26",
+      "oldJobsCount": 5,
+      "readBeforeSearch": true,
+      "searchRounds": 4,
+      "priority": [
+        "太原",
+        "晋城"
+      ],
+      "supplementalQueryCities": [
+        "大同",
+        "朔州",
+        "忻州",
+        "吕梁",
+        "晋中",
+        "阳泉",
+        "长治",
+        "临汾",
+        "运城"
+      ],
+      "directions": [
+        "政府与事业公开招聘",
+        "财政税务审计",
+        "高校财务与财税专业招聘",
+        "近3天新增公告线索"
+      ],
+      "sourcesAttempted": [
+        "山西省税务局人员招录",
+        "山西人社人事考试专栏",
+        "山西省财政税务专科学校",
+        "山西省通信管理局人事栏目",
+        "各市及高校关键词交叉检索"
+      ],
+      "coverageNote": "11市名称进入交叉检索不等于逐一完整读取每市政府、人社、财政、审计全部目录。本子任务只承担政府事业高校方向，央国企、银行及企业由其他子任务交叉核验；未混用2027届地理画像。"
+    },
+    "result": {
+      "verifiedNewJobs": 0,
+      "verifiedUpdates": 0,
+      "verifiedExcludedNotices": 2,
+      "knownExcludedPostRows": null,
+      "countingNote": "已从官方正文完成通用条件排除2份公告，均按公告数计，不把博士招聘25人或省统招总人数当作本次核验岗位数；第三方线索资格明显不符但原文未闭环的另列pending，不混入已核验排除数。"
+    },
+    "excluded": [
+      {
+        "title": "山西省2026年事业单位公开招聘公告（省税务局官网发布）",
+        "url": "https://shanxi.chinatax.gov.cn/web/detail/sx-11400-510-1817616",
+        "publishedAt": "2026-01-29",
+        "count": 1,
+        "countUnit": "公告",
+        "reason": "官方正文报名时间为2026年2月2日9:00至2月9日17:00，改报也仅2月25—26日；当前已截止，不因搜索今日抓取或包含2026届税务系统字样就作为在招新增。该原始批次与11月补充招聘不得混用报名时段。",
+        "attachmentStatus": "原文通用报名期限已足以排除；未下载岗位附件，不声称逐行检查全批岗位"
+      },
+      {
+        "title": "山西省财政税务专科学校2026年公开招聘博士研究生公告",
+        "url": "https://www.sxftc.edu.cn/info/1027/76923.htm",
+        "publishedAt": "2026-05-20",
+        "count": 1,
+        "countUnit": "公告",
+        "headcountInNotice": 25,
+        "reason": "官方招聘对象为取得博士研究生学历学位的博士毕业生；虽然5—12月招满即止，税务硕士仍不符合通用学历门槛。不能因校名包含财政税务或相关学院存在而纳入。",
+        "attachmentStatus": "正文通用博士门槛已足以排除；未对附件25名分配作岗位行计数"
+      }
+    ],
+    "pending": [
+      {
+        "title": "山西省通信学会11月公开招聘工作人员",
+        "leadUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/2/3114/470746106984448",
+        "officialListingAttempted": "https://sxca.miit.gov.cn/zwgk/rcrs/",
+        "status": "no_employer_original_do_not_add",
+        "reason": "11月27日线索确为新批，转载写11月30日至12月7日报名，不能误套8月23日旧批截止。转载职位表仅工学信息通信/计算机等、法学、中文新闻等专业，且硬性中共党员、一年以上工作经验；税务团员不符合。未定位成功当前用人单位原文与官方附件，按未晋级线索记录，不纳入正式岗位。",
+        "unitNatureWarning": "学会自述非营利学术社会团体，与学会签劳动合同；不得因第三方标事业单位或挂靠省通信管理局，就写成事业编或政府直签。"
+      },
+      {
+        "title": "山西省2026年事业单位补充招聘",
+        "officialEvidenceAttempted": "https://rst.shanxi.gov.cn/rsks/sydwks/2026/202611/t20261108_10255635.shtml",
+        "leadUrl": "https://wulanchabuxinwenwang.platform.xinhuaapp.com/detail/ace5cf8da0634aac9db7ee7630b08711?contentType=1&t=MjAyNi0xMS0wOA%3D%3D",
+        "status": "not_open_lead_original_access_failed",
+        "reason": "政府原始报名统计页面不可访问。山西晚报新华移动端转载明确报名11月8日9:00至11月10日18:00，且仅参加3月28/29日该省事业统考笔试者可补报；当前检索已是初审复审/递补阶段，不是向新考生开放的新招。未逐行核补招附件，不纳入岗位，不把复审通知当新增。"
+      },
+      {
+        "title": "山西省气象局2027应届招聘",
+        "status": "seen_not_fully_reviewed_in_this_subtask",
+        "reason": "搜索出现11月24日公告线索；本子任务没有取得原始具体财会岗位的完整专业及届别附件，不声称已核验，不把会计学岗位直接认作税务可报。相关方向交叉核验后若只有会计/财管且无相关专业条款，应排除。"
+      },
+      {
+        "title": "11月末高校及市直公招检索线索",
+        "status": "not_recruiting_or_no_finance_qualification_closure",
+        "reason": "检索命中的山西大学大同校区博士、太原学院高层次拟录用、晋中市直拟聘用、博士后拟录用、晋城市属国企体检考察等多为博士或已进后续阶段；未读原文的条目不作新增或逐岗排除计数。未发现可完成2026税务硕士资格闭环的新事业财会岗位，不等同全省没有岗位。"
+      }
+    ],
+    "existingJobs": {
+      "action": "no_changes",
+      "note": "读入5条旧库作为基线。它们属于企业/金融岗，非本子任务政府事业核验范围；本次没有新证据证明截止或撤销，未删除、未重复新增、未擅改税务相关专业认可或市区定岗。"
+    },
+    "limitations": [
+      "山西人社与通信管理局目录访问失败；原始来源或附件未闭环的线索不入库，不依第三方分类、薪资或AI问答补全。",
+      "少于10条的原因是本子任务无完成官方具体岗位+专业/届别/市区/期限闭环的新候选，不为凑数纳入博士、党员、会计单限、县乡或已截止公告。",
+      "未读私人报名材料、未注册登录、未上传资料、未联系用人单位、未写最终jobs或GitHub。"
+    ]
+  },
+  "bankAudit": {
+    "date": "2026-11-29",
+    "profile": "2026年7月税务硕士毕业、团员、晋城户籍、初级会计及CET6；只接受山西11设区市市区、市辖区。不使用2027届地理画像。",
+    "oldData": "本轮只读finance/current-jobs.json，updatedAt为2026-11-26、现有5条；旧新华临汾由主线复核，不重复算新增。",
+    "added": [],
+    "changed": [],
+    "excluded": [
+      {
+        "title": "绝对收益投资部基金经理",
+        "org": "山西证券股份有限公司",
+        "url": "https://szzg.sxzq.com/contents/2026/10/19-074c848925484d08a69ddfd3e1b7b501.html",
+        "publishedAt": "2026-10-19",
+        "reason": "官方完整原文要求5年及以上资管或公募固收相关投资经验，其中至少2年以上基金经理或投资主办经验和成功产品管理业绩。虽写条件优秀可适当放宽，未明确2026届无相应资历新人可豁免，不能把放宽条款当作已满足资格。",
+        "verification": "正文已读，无附件链接；工作地点、截止日和毕业届别未明确，不能因公司名称含山西就默认太原。"
+      },
+      {
+        "title": "多资产投资部量化投资策略投研岗（宏观）",
+        "org": "山西证券股份有限公司",
+        "url": "https://szzg.sxzq.com/contents/2026/10/19-d106f726c93c45e19d16d670a3767947.html",
+        "publishedAt": "2026-10-19",
+        "reason": "官方完整原文要求重点大学数学、物理、计算机等相关专业硕士、2年以上工作经历、成熟股指或商品CTA策略，以及C++或Python技能。税务应届画像无上述经验和策略成果，不能仅因金融资产工作而判为可报。优秀者可放宽条款未构成应届豁免确认。",
+        "verification": "正文已读，无附件链接；工作地点、截止日和届别未明确，不推定在山西市区。"
+      }
+    ],
+    "pending": [
+      {
+        "title": "中国信达山西分公司招聘（前台业务拓展、中后台业务管理）",
+        "url": "https://campus.51job.com/cindashx2026/",
+        "reason": "检到企业招聘专题摘要接受财务会计经济金融等相关专业应届硕士；前台含不良资产经营、尽调和客户拓展，中后台侧重党务法律。专题原页本次超时，未核完整届别、期限、政治要求、合同主体和实际市区，不能凭2026网址或摘要晋级，也不将党务或客户营销直接当财会岗。"
+      },
+      {
+        "title": "山西省征信有限公司2026年社会公开招聘3人",
+        "url": "https://sxzx.sxrzxy.cn/",
+        "clueUrl": "https://www.gaoxiaojob.com/announcement/detail/446276.html",
+        "reason": "转载显示11月13日至12月3日报名并含数据开发岗；已追企业原入口，但原网页不可访问，未读报名须知附件、具体另外岗位及专业经验，不能以征信金融属性认定税务可报。"
+      },
+      {
+        "title": "山西晋中-财务管理岗",
+        "org": "中国太平洋财产保险股份有限公司山西分公司",
+        "clueUrl": "https://guoqizp.51job.com/shanxisheng/caiwu/",
+        "reason": "仅招聘平台聚合页见8月11日发布、晋中、在校或应届字样及4—6千摘要；没有单位原始具体职位正文，无法核2026届、税务专业、正式用工、市区和截止，不晋级，不把平台金额当官方承诺。"
+      },
+      {
+        "title": "山西证券2027校招业务核算岗等",
+        "clueUrl": "https://jinliqiuzhi.com/jobs/719655.html",
+        "reason": "第三方具体岗位及校招汇总显示10月25日已截止，未取得延期或重开官方依据。检索摘要亦提示2026年7月毕业可能覆盖，故不能仅按2027标题排除2026届；本轮问题是已过期且无官方当前开放证明，不入库。"
+      },
+      {
+        "title": "泰康人寿山西分公司风险管理（2027校招）J90537",
+        "clueUrl": "https://jinliqiuzhi.com/jobs/campus/太原/中后台",
+        "reason": "仅第三方条目，未取得官方具体职位正文和2026届认可，不能把2027标题下风险岗位当2026届明确可报，也不凭第三方太原标签认定市区定岗。"
+      },
+      {
+        "title": "浙商银行太原分行四季度社会招聘",
+        "url": "https://zp.czbank.com.cn/zpWebMobile/loginController/checkPage.mvc?pageType=2",
+        "reason": "今日官方公开门户仍显示太原分行4岗及招聘项目截至12月31日、简历接收中，但当前全国第一页仅载广州天津具体岗位，未在本次返回中加载太原4岗明细。因此不将11月26曾读的具体经验条件冒称今日重新完整核验，不新增、不删除旧数据。未登录或越权取受限信息。"
+      }
+    ],
+    "coverage": [
+      {
+        "scope": "银行和资产管理机构",
+        "detail": "三轮检索覆盖山西银行保险证券财务审计风控资金资产方向，读浙商官方招聘列表，追中国信达山西企业专题及山西省征信原入口。访问失败即留pending，没有连续长重试。"
+      },
+      {
+        "scope": "保险和证券",
+        "detail": "读山西证券公募招聘栏目及两份具体官方原文，检索太保晋中财务、泰康山西风险、国寿财务线索；不把保险营销、理财规划、续保、组训、纪检等直接当财会。"
+      },
+      {
+        "scope": "地域",
+        "detail": "以山西全省及太原优先，并以晋城、大同、朔州、忻州、吕梁、晋中、阳泉、长治、临汾、运城组合检索；本轮未取得这些城市新合格岗的完整官方闭环。未将仅山西省内或地市列表推定为市区。"
+      },
+      {
+        "scope": "计数",
+        "detail": "新增0、变化0；2个官方原文岗位按经验、专业与能力门槛不晋级；6项线索未核全或已过期转载待确认。未以第三方岗位数、宣讲场次或检索方向数冒充新增。"
+      }
+    ],
+    "notes": "只处理本轮新金融机构线索，不变更最终jobs、不写GitHub、不读取个人资料、不重复保存大快照。"
+  },
+  "enterpriseAudit": {
+    "date": "2026-11-29",
+    "repository": "peggie1/shanxi-finance-radar",
+    "scope": "山西企业财务税务审计资金预算岗位；旧和创与天扬由主线处理，银行及公职由其他分支处理",
+    "profileApplied": "2026年7月税务专业硕士毕业、共青团员、晋城户籍、初级会计资格、英语六级；不套2027届地理画像",
+    "added": [
+      "ccgc-first-bureau-environment-taiyuan-accountant-2027-window-2026"
+    ],
+    "changed": [],
+    "verifiedPromotionCount": 1,
+    "officialExclusionCount": 0,
+    "addedEvidence": [
+      {
+        "org": "中煤一局集团有限公司环境分公司",
+        "position": "资产财务部会计",
+        "source": "http://dyktj.ccgc.cn/e/action/ShowInfo.php?classid=110&id=48568",
+        "officialAttachment": "http://dyktj.ccgc.cn/d/file/p/2026/11-19/4fbb7c4a2675f8ca10034e6c42d79a88.xls",
+        "attachmentPosition": "Sheet1第21行（原表序号19）；同具体用人单位由第19行环境分公司合并单元格延续",
+        "verifiedRow": {
+          "specificEmployer": "环境分公司",
+          "position": "资产财务部会计",
+          "location": "山西太原",
+          "major": "财务管理、会计学等相关专业",
+          "headcount": 1,
+          "degree": "本科及以上",
+          "remark": "空白"
+        },
+        "graduationRule": "原公告虽题名2027，明确2026毕业且2026、2027择业期内未落实工作单位者按应届同等待遇，未按标题错误排除。",
+        "assessment": "不高于5:1直接面试，高于5:1增加笔试，入围/计分/合格线见候选important；不简写为必然免笔试。",
+        "riskFlags": [
+          "税务是否相关专业须确认",
+          "太原具体市区和驻场待确认",
+          "2026毕业未落实单位须本人符合",
+          "合同具体法人待确认",
+          "研究生补贴不是固定月薪下限"
+        ],
+        "technicalVerification": "官网HTTPS超时但HTTP可读取。官方XLS已在内存成功解析24行9列并复核目标合并行；初次控制台中文显示乱码，改用JSON Unicode转义后确认财务管理、会计学等相关专业原文，无改表。"
+      }
+    ],
+    "pending": [
+      {
+        "org": "晋城地信测绘有限公司",
+        "position": "出纳（临时用工）",
+        "leadSources": [
+          "https://fenbi.com/page/exam-information-detail/470661172065280",
+          "https://www.pre.gongkaoleida.cn/article/3210283"
+        ],
+        "claimedWindow": "2026-11-24 08:00至2026-11-30 18:00，仅转载口径",
+        "officialPagesChecked": [
+          "http://www.jccq.gov.cn/zwgk/gsgg/",
+          "http://www.jccq.gov.cn/ztzl/rmjz/",
+          "https://zwfw.jcgov.gov.cn/Portal/Portal/Agency/AgencyInfo?id=54164"
+        ],
+        "reason": "继续按单位全名、报名邮箱、城区融媒体精准追源，仍未取得原招聘正文及附件。城区公示公告HTTP本次502，融媒矩阵200可读但只提供媒体入口/二维码，未直接给该公告。政府中介超市能核对公司存在及办公地址，不能用工商/服务机构登记替代招聘专业、届别、期限及用工证明。",
+        "observedRestrictions": "第三方称专科及以上、30岁以下、财务会计相关专业、专业须与毕业证一致、经验优先、试用期3个月和临时用工。均未写作已核事实；税务认可及2026社会资格也待单位核实。不得写正式国企直签或事业编，不因此上传任何身份证、成绩等资料。",
+        "notPromoted": true
+      },
+      {
+        "org": "中煤一局集团有限公司山西分公司",
+        "position": "经营管理部预算员",
+        "source": "http://dyktj.ccgc.cn/e/action/ShowInfo.php?classid=110&id=48568",
+        "officialAttachment": "http://dyktj.ccgc.cn/d/file/p/2026/11-19/4fbb7c4a2675f8ca10034e6c42d79a88.xls",
+        "verifiedRow": "序号14，山西太原，1人，本科及以上，法律、经济学、工商管理等相关专业，备注空白。",
+        "reason": "2026择业窗口已闭环，税务是否属经济相关需确认；岗位表只有预算员标题，未列具体职责，可能涉及工程经营或造价投标而不是本画像财政财务预算。缺职责和具体市区，不为增加条数晋级。"
+      }
+    ],
+    "excludedLeadsWithoutOfficialClosure": [
+      {
+        "org": "中煤集团山西有限公司所属煤矿",
+        "source": "https://www.fenbi.com/page/exam-information-detail/470683819472896",
+        "reason": "11月24日第二批社会招聘新线索列煤矿采掘、机电、通防及井下特种作业，无财务岗；地点为兴县、中阳、临县、昔阳、古交等县/县级市，不符合画像。未用集团总部太原当矿区定岗。此次未取得单位官方原文，不计官方已核岗位。"
+      },
+      {
+        "org": "山西政府投资资产管理中心有限公司太原分公司",
+        "source": "https://beijing.fenbi.com/zhaokao/detail/3114/470519631340544",
+        "reason": "第三方新线索显示报名11月16—20日已过，主营九康优选电商推广销售；不因资产管理单位名称就推成财务内控岗位。本次不再追已过期非财务线索，不计官方已核。"
+      },
+      {
+        "org": "中国电子科技集团公司第二研究所",
+        "position": "总账报表会计岗",
+        "source": "https://m.gaoxiaojob.com/rczhaopin/shanxi/guoqi_chunagang",
+        "reason": "正规企业聚合目录仍展示9月24日岗位，但未闭环官方具体专业、工作经验、覆盖2026届和截止；不采用聚合薪酬及应届标签，不晋级。此项为待追源而非认定企业岗位不合法。"
+      }
+    ],
+    "coverage": {
+      "citiesInSearch": [
+        "太原",
+        "晋城",
+        "大同",
+        "朔州",
+        "忻州",
+        "吕梁",
+        "晋中",
+        "阳泉",
+        "长治",
+        "临汾",
+        "运城"
+      ],
+      "rounds": "有限批次关键词检索及主管官网追源，发现中煤一局后以原公告和原岗位表闭环收口，不宣称各市企业均已逐个覆盖。",
+      "officialRecruitmentIndex": "https://gzw.shanxi.gov.cn/xwfb/gqzp/",
+      "officialIndexObservation": "今日实际HTTP请求正文显示最新招聘为10月12日太重社招，随后8月26日晋阳及大量拟录用结果；不能使用搜索缓存停在5月的目录作为当前状态，也不能把目录在列当作仍报名。",
+      "channels": [
+        "山西国资委公开招聘目录",
+        "晋城城区政府公示和融媒矩阵",
+        "晋城政府中介机构登记仅核公司存在",
+        "中煤一局单位官网原文及原始XLS",
+        "用人单位指定招聘组织方鑫富源官网",
+        "高校就业网/第三方仅作发现线索"
+      ],
+      "limits": "本分支新增1条，其他线索缺官方或专业/职责/地域闭环不入库。未以全国聚合数量或新检索方向数冒充有效岗位数。"
+    },
+    "oldDataHandling": "旧5条只读用于字段及去重；最终保留、变更和下架由主线统一处理。",
+    "privacy": "无私人材料访问、无登录、无上传、无申请、无邮件或电话联系、无GitHub写操作。"
+  },
+  "validation": {
+    "rootKeys": [
+      "updatedAt",
+      "jobs"
+    ],
+    "requiredFieldCount": 32,
+    "jobCount": 6,
+    "missingOrExtraFields": 0,
+    "enumErrors": 0,
+    "dateErrors": 0,
+    "duplicateIds": 0,
+    "invalidSalaryMin": 0,
+    "profileIsolation": true
+  },
+  "publication": {
+    "status": "pending_after_commit",
+    "geographyPrecedingTaskVerified": {
+      "checkedAt": "2026-11-29",
+      "repository": "peggie1/job-radar",
+      "commit": "c706e381132aa3887c1382f8ef4709a28ec5675e",
+      "repo": {
+        "sha": "697f917d8933ed3f138a7d1ec5639b49b499d442",
+        "count": 116,
+        "date": "北京时间 2026-11-29"
+      },
+      "deployment": {
+        "runId": 46219803858,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      "website": {
+        "url": "https://peggie1.github.io/job-radar/jobs.json",
+        "updatedAt": "北京时间 2026-11-29",
+        "count": 116,
+        "expiredCount": 0,
+        "tianjinFirstGeographyCount": 33
+      },
+      "result": "已核对仓库内容、成功发布运行及实际网站数据；本次发布成功，之前滞留11月24日的问题在本次数据发布后不再复现。未修改工作流，未声称定位到此前失败根因。"
+    }
+  },
+  "privacy": "仅公开招聘信息；无注册、投递、材料上传、电话邮件、私人材料读取。"
+}
