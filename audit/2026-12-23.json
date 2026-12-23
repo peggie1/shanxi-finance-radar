@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-23",
+  "repository": "peggie1/shanxi-finance-radar",
+  "baselineJobsSha": "e199806abce356634bfa49a60a17856efd61f28b",
+  "before": 6,
+  "retained": 6,
+  "added": 0,
+  "changed": 0,
+  "removed": 0,
+  "after": 6,
+  "knownDeadlineWithin7Days": 0,
+  "unknownDeadlines": 5,
+  "newHardExcludedSpecificFinancePosts": 0,
+  "newNonFinanceAnnouncementsScreened": 2,
+  "newPostProcedureAnnouncementsScreened": 1,
+  "coverage": {
+    "government": "省人社+11设区市政府/人社/官方人才网+省财政税务审计15入口，本日全部GET200；并非穷尽全部下属栏目。",
+    "enterprise": "国资委、太重、晋能/煤业、潞安、交控、赛鼎6组，重核中通141015；中煤一局超时沿原始正文与XLS证据保留。",
+    "financialInstitutions": "新华保险、晋商、山西银行、太保、太平、山西证券、长城资产、民生人寿8家；具体原文不足或访问失败如实待核。",
+    "firms": "和创、天扬校园主表和完整详情，省注协/税协及信永中和、立信、中证天通原招聘交叉；学校/第三方不能替代单位原文。"
+  },
+  "existingJobChecks": [
+    {
+      "id": "hechuang-taiyuan-accounting-assistant-open",
+      "url": "https://www.hcfhy.cn/a-job.asp",
+      "result": "本日官方具体页/列表及原条件复核，无实质字段变化",
+      "deadline": null,
+      "match": "备选"
+    },
+    {
+      "id": "citcc-shanxi-xiaodian-finance-campus-2027",
+      "url": "https://wejob.chinatelecom.com.cn/wt/TELE/web/index?brandCode=1#/postinquiry?data=eyJwb3N0TmFtZSI6Iui0ouWKoSIsInR5cGUiOiIxIiwiZmlsdGVycyI6eyJ3b3JrQ2l0eSI6IltcIjAvNC80M1wiXSIsInBvc3RUeXBlIjoiIn0sInJlY3J1aXRQcm9qZWN0IjoiIiwicmVjcnVpdFByb2plY3ROYW1lIjoiIn0%3D",
+      "result": "本日官方具体页/列表及原条件复核，无实质字段变化",
+      "deadline": null,
+      "match": "可尝试"
+    },
+    {
+      "id": "tianyang-taiyuan-tax-firm-assistant-2026",
+      "url": "https://www.tianyangtax.net/callindex/calldetail/",
+      "result": "本日官方具体页/列表及原条件复核，无实质字段变化",
+      "deadline": null,
+      "match": "可尝试"
+    },
+    {
+      "id": "tianyang-taiyuan-accounting-firm-assistant-2026",
+      "url": "https://www.tianyangtax.net/call/call05",
+      "result": "本日官方具体页/列表及原条件复核，无实质字段变化",
+      "deadline": null,
+      "match": "可尝试"
+    },
+    {
+      "id": "nci-shanxi-linfen-compliance-risk-j16809-campus-open",
+      "url": "https://nci.zhiye.com/zpdetail/621152405",
+      "result": "本日官方具体页/列表及原条件复核，无实质字段变化",
+      "deadline": null,
+      "match": "备选"
+    },
+    {
+      "id": "ccgc-first-bureau-environment-taiyuan-accountant-2027-window-2026",
+      "url": "http://dyktj.ccgc.cn/e/action/ShowInfo.php?classid=110&id=48568",
+      "result": "本日原文超时；保留11/29原文及XLS完整证据、2027-03-31期限，无撤销证据",
+      "deadline": "2027-03-31",
+      "match": "可尝试"
+    }
+  ],
+  "newNotPromoted": [
+    {
+      "name": "阳泉市审计局职位1（第三方C060701）",
+      "result": "关联2027定向选调第三批，大学原省委公告12/16—21报名已闭，23日18时仅审查；原表具体行未取得，不入库不将第三方党员字段当已核，也不计具体硬排。",
+      "primaryReference": "https://cug.91wllm.cn/news/view/aid/308097/tag/xds"
+    },
+    {
+      "name": "长城资产山西线索",
+      "result": "总公告12/27截止，境内2027/境外2026—27初就业；山西具体岗位未核，未列已核7日截止。",
+      "source": "https://www.gwamcc.com/JobDatetal.aspx?liName=129&ID=79462"
+    },
+    {
+      "name": "民生山西后台混池、赛鼎费用核算/审计、中证天通/立信/信永中和、第三方中信天成及招聘会",
+      "result": "原岗位、2026受理、税务认可、具体市区、当前期限等闭环不足，仅线索，不把活动或混池人数当岗位。"
+    }
+  ],
+  "limitations": [
+    "中煤一局超时沿原证，不声称今日完整重读附件；其他平台前端壳/403/失败不等于单位无岗。",
+    "5条期限未公布，不能把没有明确7日截止解释成不急或永久开放。",
+    "专业、届别或市区待确认均保留原提醒；不使用地理用户学校、本科、2027毕业条件，不上传私人简历证件成果。",
+    "新增不足10条：本轮已核新增0、具体财会岗新硬排0；另筛非财会2条、招聘后续1条为公告级，旧排除不重复计算。"
+  ],
+  "validation": {
+    "count": 6,
+    "errors": []
+  },
+  "order": "地理a589915b7800cbdff05b6bcab3104943297b2903提交并回读117条后才读取本库，分别提交，未改另仓库数据。"
+}
