@@ -1,0 +1,1654 @@
+{
+  "date": "2026-12-30",
+  "triggerAtUtc": "2026-12-29T15:07:33.713Z",
+  "repository": "peggie1/shanxi-finance-radar",
+  "geographyPrecededAndReadBack": true,
+  "baselineJobsSha": "1be66cfbf643c5c089793090a4ff7ed216d764b4",
+  "counts": {
+    "before": 6,
+    "added": 2,
+    "changed": 0,
+    "removed": 0,
+    "after": 8,
+    "knownDeadlineWithin7Days": 2,
+    "unknownDeadlines": 5,
+    "newHardExcludedConcreteFinancePosts": 2,
+    "newExcludedAnnouncementLevelOnly": 7
+  },
+  "diff": {
+    "added": [
+      "sxct-2026-campus-middle-risk-control",
+      "sxct-2026-campus-fund-investment-business"
+    ],
+    "changed": [],
+    "removed": []
+  },
+  "governmentAudit": {
+    "date": "2026-12-30",
+    "triggerDateBeijing": "2026-12-29",
+    "repository": "peggie1/shanxi-finance-radar",
+    "scope": "独立财会政府/事业单位分支，仅公开网页读取。未修改jobs.json或远端，未联系用人单位，未登录或使用个人资料。",
+    "profile": "2026年7月税务硕士、共青团员、晋城户籍、初级会计师、CET6。仅山西11设区市市区/市辖区，不接受县/县级市/乡镇。不借用地理用户本科或2027资格。",
+    "baseline": {
+      "local": "outputs/daily-2026-12-29/finance/jobs-before.json",
+      "count": 6,
+      "updatedAt": "2026-12-24",
+      "comparisonAudit": "outputs/daily-2026-12-24/finance/public-audit.json",
+      "previousExcludedNotRecounted": [
+        "吕梁9820/9818拟聘",
+        "吕梁9817辅警统计",
+        "长治巡逻队招聘及24日后续",
+        "运城652612公益岗拟安置",
+        "省体育局教练员/优秀运动员、各博士招聘旧排除"
+      ]
+    },
+    "counts": {
+      "mainSources": 15,
+      "successfulMainSources": 15,
+      "failedMainSources": 0,
+      "newVerifiedPosts": 0,
+      "patches": 0,
+      "removalRecommendations": 0,
+      "newFullReadExcludedAnnouncements": 7,
+      "newHardExcludedConcreteFinancePosts": 0,
+      "newReviewedConcreteNonFinancePosts": 1,
+      "pendingAnnouncements": 2
+    },
+    "candidates": [],
+    "patches": [],
+    "removalRecommendations": [],
+    "sourceChecks": [
+      {
+        "region": "晋城",
+        "url": "https://www.jcgov.gov.cn/dtxx/gsgg/",
+        "status": 200,
+        "error": null,
+        "length": 36929,
+        "indexBodyRead": true,
+        "recruitmentLinks": [
+          {
+            "url": "https://www.jcgov.gov.cn/dtxx/gsgg/202612/t20261218_2424484.shtml",
+            "title": "关于2027年贺岁普通纪念币和2027年贺岁纪念钞晋城市预约兑换网点及数量信息的公告"
+          },
+          {
+            "url": "https://www.jcgov.gov.cn/dtxx/gsgg/202612/t20261214_2422247.shtml",
+            "title": "晋城市2026年市直事业单位公开招聘推迟体检人员聘用公示"
+          },
+          {
+            "url": "https://www.jcgov.gov.cn/dtxx/gsgg/202612/t20261214_2422311.shtml",
+            "title": "晋城市上党梆子传习所2026年公开招聘戏曲演员公告"
+          },
+          {
+            "url": "https://www.jcgov.gov.cn/dtxx/gsgg/202612/t20261210_2421098.shtml",
+            "title": "晋城市2026年事业单位公开招聘补充招聘工作人员体检考察公告"
+          },
+          {
+            "url": "https://www.jcgov.gov.cn/dtxx/gsgg/202612/t20261202_2418448.shtml",
+            "title": "晋城市2026年事业单位公开招聘补充招聘工作人员面试公告"
+          },
+          {
+            "url": "http://www.jcrcw.com/",
+            "title": "晋城人才网"
+          }
+        ],
+        "note": "入口及可见招聘链接只读核验；HTTP200不等于全市各栏目/全部附件完整核验。"
+      },
+      {
+        "region": "太原",
+        "url": "https://rsj.taiyuan.gov.cn/",
+        "status": 200,
+        "error": null,
+        "length": 38313,
+        "indexBodyRead": true,
+        "recruitmentLinks": [
+          {
+            "url": "https://rsj.taiyuan.gov.cn/gzdt/20261026/30326364.html",
+            "title": "人才智力交流大会丨太原市上千岗位集中揽才"
+          },
+          {
+            "url": "https://rsj.taiyuan.gov.cn/gzdt/20261230/30338478.html",
+            "title": "2026年，太原市拓岗促就业招聘活动交出暖心答卷"
+          },
+          {
+            "url": "https://rsj.taiyuan.gov.cn/gzdt/20261209/30334431.html",
+            "title": "太原这场招聘会，打造就业服务新体验"
+          },
+          {
+            "url": "http://epaper.tyrbw.com/tyrb/html/2026-12/21/content_1_253911.htm",
+            "title": "【太原日报】我市举办山西中部城市群联合招聘会"
+          },
+          {
+            "url": "http://epaper.tyrbw.com/tyrb/html/2026-12/18/content_3_253633.htm",
+            "title": "【太原日报】古交市举办冬日招聘会"
+          },
+          {
+            "url": "https://rsj.taiyuan.gov.cn/bgxz22.html",
+            "title": "表格下载"
+          }
+        ],
+        "note": "入口及可见招聘链接只读核验；HTTP200不等于全市各栏目/全部附件完整核验。"
+      },
+      {
+        "region": "朔州",
+        "url": "http://rsj.shuozhou.gov.cn/",
+        "status": 200,
+        "error": null,
+        "length": 30399,
+        "indexBodyRead": true,
+        "recruitmentLinks": [
+          {
+            "url": "http://rsj.shuozhou.gov.cn/gzdt_14401/202612/t20261219_818589.html",
+            "title": "市人社局市直政府系统事业单位新任职新聘任新招聘..."
+          },
+          {
+            "url": "http://rsj.shuozhou.gov.cn/gzdt_14401/202612/t20261219_818589.html",
+            "title": "市人社局市直政府系统事业单位新任职新聘任新招聘..."
+          },
+          {
+            "url": "http://rsj.shuozhou.gov.cn/gzdt_14401/202612/t20261215_818002.html",
+            "title": "职引青春 攻坚护航 山阴县举办高校毕业生专场招聘会"
+          },
+          {
+            "url": "http://rsj.shuozhou.gov.cn/zwgk/202612/t20261221_818795.html",
+            "title": "关于拟拨付2027年应届高校毕业生一次性求职补贴的公示"
+          },
+          {
+            "url": "http://rsj.shuozhou.gov.cn/rsks/202612/t20261218_818488.html",
+            "title": "朔州市草牧业发展中心急需紧缺高层次人才公开招聘..."
+          },
+          {
+            "url": "http://rsj.shuozhou.gov.cn/rsks/202612/t20261211_817587.html",
+            "title": "朔州市市直事业单位2026年公开招聘 补充招聘工作人..."
+          },
+          {
+            "url": "http://rsj.shuozhou.gov.cn/rsks/202612/t20261208_817234.html",
+            "title": "2026年朔州市事业单位公开招聘急需紧缺高层次人才..."
+          },
+          {
+            "url": "http://rsj.shuozhou.gov.cn/rsks/202612/t20261205_816964.html",
+            "title": "朔州市事业单位2026年公开招聘补充招聘工作人员面..."
+          },
+          {
+            "url": "http://rsj.shuozhou.gov.cn/rsks/202611/t20261130_816238.html",
+            "title": "朔州市草牧业发展中心 急需紧缺高层次人才公开招..."
+          },
+          {
+            "url": "http://rsj.shuozhou.gov.cn/rsks/202611/t20261127_816066.html",
+            "title": "朔州职业技术学院急需紧缺高层次人才公开 招聘拟..."
+          },
+          {
+            "url": "http://rsj.shuozhou.gov.cn/rsks/202611/t20261127_816022.html",
+            "title": "朔州市事业单位2026年公开招聘 补充招聘工作人员面..."
+          },
+          {
+            "url": "http://rsj.shuozhou.gov.cn/jycy/202612/t20261228_819576.html",
+            "title": "2026年朔州市就业创业服务中心岗位（七十）"
+          },
+          {
+            "url": "http://rsj.shuozhou.gov.cn/jycy/202612/t20261228_819575.html",
+            "title": "2026年朔州市就业创业服务中心岗位（六十九）"
+          },
+          {
+            "url": "https://mp.weixin.qq.com/s/nisOKlf8NsmW2YsJKzGy0w",
+            "title": "山西急需这些技能人才！首批15个紧缺工种公布"
+          },
+          {
+            "url": "http://rsj.shuozhou.gov.cn/jycy/202612/t20261221_818694.html",
+            "title": "“暖冬送岗 职引未来” 专场招聘会本周二启幕！"
+          },
+          {
+            "url": "http://www.shuozhou.gov.cn/ztjs/rlzy/rcyj/",
+            "title": "实施人才战略服务能源革命"
+          }
+        ],
+        "note": "入口及可见招聘链接只读核验；HTTP200不等于全市各栏目/全部附件完整核验。"
+      },
+      {
+        "region": "晋中",
+        "url": "https://rsj.sxjz.gov.cn/",
+        "status": 200,
+        "error": null,
+        "length": 38794,
+        "indexBodyRead": true,
+        "recruitmentLinks": [
+          {
+            "url": "https://rsj.sxjz.gov.cn/gzdt/content_589381",
+            "title": "转载|财政部部长蓝佛安：2027年着力保障和改善…"
+          },
+          {
+            "url": "https://rsj.sxjz.gov.cn/gzdt/content_589381",
+            "title": "转载|财政部部长蓝佛安：2027年着力保障和改善民生…"
+          },
+          {
+            "url": "https://rsj.sxjz.gov.cn/gzdt/content_586992",
+            "title": "中央机关及其直属机构2027年度考试录用公务员山西考区笔试…"
+          },
+          {
+            "url": "https://rsj.sxjz.gov.cn/tzgg/content_588168",
+            "title": "转发《关于促进技能人才工资合理增长的通知》的通知"
+          }
+        ],
+        "note": "入口及可见招聘链接只读核验；HTTP200不等于全市各栏目/全部附件完整核验。"
+      },
+      {
+        "region": "吕梁",
+        "url": "https://www.llrc.com.cn/",
+        "status": 200,
+        "error": null,
+        "length": 84943,
+        "indexBodyRead": true,
+        "recruitmentLinks": [
+          {
+            "url": "https://www.llrc.com.cn/",
+            "title": "网站首页 公开招聘 招聘会 根治欠薪 党员之家 县市机构 找工作"
+          },
+          {
+            "url": "https://www.llrc.com.cn/resume.html",
+            "title": "招人才"
+          },
+          {
+            "url": "https://www.llrc.com.cn/index/article/download.html",
+            "title": "下载专区"
+          },
+          {
+            "url": "https://www.llrc.com.cn/article/9809.html",
+            "title": "吕梁市市直机关事业单位公益性岗位拟招用人员公示 2026-12-17"
+          },
+          {
+            "url": "https://www.llrc.com.cn/article/9831.html",
+            "title": "吕梁市交城县所属事业单位2026年公开招聘补充招聘体检及考察公告 2026-12-29"
+          },
+          {
+            "url": "https://www.llrc.com.cn/article/9830.html",
+            "title": "山西离柳焦煤集团有限公司2026年度公开招聘山西杏花检测技术有限公司专业技术人员资格复审公告 2026-12-29"
+          },
+          {
+            "url": "https://www.llrc.com.cn/article/9829.html",
+            "title": "山西离柳焦煤集团有限公司2026年度公开招聘工作人员资格复审公告 2026-12-29"
+          },
+          {
+            "url": "https://www.llrc.com.cn/article/9828.html",
+            "title": "吕梁市2026年基层医疗卫生机构公开招聘工作人员体检及考察递补公告 2026-12-29"
+          },
+          {
+            "url": "https://www.llrc.com.cn/article/9827.html",
+            "title": "吕梁市大学生乡村医生专项计划2026年公开招聘工作人员综合成绩公示 2026-12-28"
+          },
+          {
+            "url": "https://rcbm.llrc.com.cn/rcbm/index.html#/index",
+            "title": "公开招聘考试通道一 (吕梁人才招考报名平台)"
+          },
+          {
+            "url": "http://rsbm.llrc.com.cn:8082/rsbm/index.html#/index",
+            "title": "公开招聘考试通道二 (吕梁市人事和技能考试中心)"
+          },
+          {
+            "url": "https://www.llrc.com.cn/article/9821.html",
+            "title": "关于举办高校毕业生就业服务专场招聘会征集用人单位的公告"
+          },
+          {
+            "url": "https://www.llrc.com.cn/article/9808.html",
+            "title": "关于举办“就在山西”万达专场招聘会征集用人单位的公告"
+          },
+          {
+            "url": "https://www.llrc.com.cn/article/9804.html",
+            "title": "关于举办“就在山西”——职引未来 “吕梁精选”专场招聘会征集用人单位的公告"
+          },
+          {
+            "url": "https://www.llrc.com.cn/article/9787.html",
+            "title": "关于开展“就在山西”—职引未来吕梁市2026高校毕业生秋季吕梁职业技术学院专场招聘会征集用人单位的公告"
+          },
+          {
+            "url": "https://www.llrc.com.cn/article/9775.html",
+            "title": "关于开展“就在山西”—吕梁市2026年万达广场 专场招聘会征集用人单位的公告"
+          },
+          {
+            "url": "https://www.llrc.com.cn/article/9771.html",
+            "title": "关于开展“就在山西”—职引未来吕梁市2026高校毕业生秋季专场招聘会征集用人单位的公告"
+          },
+          {
+            "url": "https://www.llrc.com.cn/article/9762.html",
+            "title": "秋日大型招聘即将来袭 吕梁市2026年百日千万专场招聘会征集用人单位公告"
+          }
+        ],
+        "note": "入口及可见招聘链接只读核验；HTTP200不等于全市各栏目/全部附件完整核验。"
+      },
+      {
+        "region": "忻州",
+        "url": "https://rsj.sxxz.gov.cn/",
+        "status": 200,
+        "error": null,
+        "length": 67624,
+        "indexBodyRead": true,
+        "recruitmentLinks": [
+          {
+            "url": "https://rsj.sxxz.gov.cn/fwpt/zlxz/",
+            "title": "资料下载"
+          },
+          {
+            "url": "https://mp.weixin.qq.com/s/KEHXXBLPZ069UfBaivgegA",
+            "title": "关于就业、社保、人才，未来五年这么干！"
+          },
+          {
+            "url": "https://rsj.sxxz.gov.cn/zwyw/stdt/202610/t20261013_4211355.html",
+            "title": "我省将启动2026年第三批省本级就业见习岗位报名工作"
+          },
+          {
+            "url": "https://rsj.sxxz.gov.cn/zwgk/bmwj/202605/t20260512_4181677.html",
+            "title": "关于转发《忻州市就业和人才服务中心关于拟发放就业见习..."
+          },
+          {
+            "url": "https://rsj.sxxz.gov.cn/zwgk/bmwj/202605/t20260507_4180687.html",
+            "title": "关于转发《市直公益性岗位安置人员名单公示》"
+          },
+          {
+            "url": "https://rsj.sxxz.gov.cn/fwpt/bgfb/202603/t20260331_4171363.html",
+            "title": "（中级工）工人技术等级岗位考核审批表"
+          },
+          {
+            "url": "https://rsj.sxxz.gov.cn/fwpt/bgfb/202603/t20260331_4171362.html",
+            "title": "（初级工）工人技术等级岗位考核审批表"
+          },
+          {
+            "url": "https://rsj.sxxz.gov.cn/fwpt/bgfb/202510/t20251013_4130763.html",
+            "title": "2025年度桐欣英才计划技能领域人才项目申报资料"
+          }
+        ],
+        "note": "入口及可见招聘链接只读核验；HTTP200不等于全市各栏目/全部附件完整核验。"
+      },
+      {
+        "region": "省人社",
+        "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/",
+        "status": 200,
+        "error": null,
+        "length": 27523,
+        "indexBodyRead": true,
+        "recruitmentLinks": [
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/",
+            "title": "事业单位公开招聘信息"
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/",
+            "title": "事业单位公开招聘信息专栏"
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/",
+            "title": "事业单位公开招聘..."
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/rcfzxczl/",
+            "title": "深化人才发展体制..."
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/",
+            "title": "事业单位公开招聘..."
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/szsydwzpgg/202612/t20261222_10313311.shtml",
+            "title": "山西省体育局直属事业单位2026年度 公开招聘教练员公告"
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/szsydwzpgg/202612/t20261222_10313309.shtml",
+            "title": "山西省体育局直属事业单位2026年度 公开招聘优秀运动员公告"
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/szsydwzpgg/202612/t20261208_10281975.shtml",
+            "title": "忻州师范学院 2026年第二批公开招聘博士研究生公告"
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/szsydwzpgg/202612/t20261208_10281925.shtml",
+            "title": "山西省测绘地理信息院 2026年公开招聘博士研究生公告"
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/szsydwzpgg/202612/t20261207_10280189.shtml",
+            "title": "山西农业大学 2026年第二批公开招聘博士研究生公告"
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/szsydwzpgg/202611/t20261130_10274977.shtml",
+            "title": "山西文化旅游职业大学 2026年公开招聘博士研究生补充公告"
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/szsydwzpgg/202611/t20261130_10274320.shtml",
+            "title": "山西财经大学 2026年公开招聘博士研究生补充公告"
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/szsydwzpgg/202611/t20261130_10274294.shtml",
+            "title": "山西省心血管病医院 2026年急需紧缺高层次人才招聘公告（第二批）"
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/szsydwzpgg/202611/t20261130_10274259.shtml",
+            "title": "山西中医药大学附属医院 2026年急需紧缺高层次人才招聘公告（第二批）"
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/sxsydwzpgg/202608/t20260807_10195326.shtml",
+            "title": "运城市委党校2026年公开招聘博士研究生2名"
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/sxsydwzpgg/202608/t20260805_10191148.shtml",
+            "title": "运城护理职业学院2026年公开招聘博士研究生2名"
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/sxsydwzpgg/202607/t20260703_10169743.shtml",
+            "title": "太原学院2026年公开招聘博士研究生10名"
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/sxsydwzpgg/202607/t20260701_10167930.shtml",
+            "title": "晋中市第一人民医院和晋中市中医院2026年“市招县用”公开招聘工作人员10名"
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/sxsydwzpgg/202607/t20260701_10167928.shtml",
+            "title": "吕梁市2026年使用事业编制引育重点产业人才公开招聘工作人员35名"
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/sxsydwzpgg/202606/t20260612_10145096.shtml",
+            "title": "2026年朔州市事业单位公开招聘急需紧缺高层次人才85名"
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/sxsydwzpgg/202606/t20260612_10145093.shtml",
+            "title": "晋中市第二人民医院2026年公开招聘急需紧缺高层次人才4名"
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/sxsydwzpgg/202606/t20260612_10145091.shtml",
+            "title": "晋中市第一人民医院2026年公开招聘博士研究生5名"
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/sxsydwzpgg/202606/t20260608_10141596.shtml",
+            "title": "大同市2026年事业单位公开招聘博士研究生60名"
+          },
+          {
+            "url": "https://rst.shanxi.gov.cn/ztzl/zpxx/zyzj/202611/t20261124_10265928.shtml",
+            "title": "山西省气象局2027年公开招聘应届毕业生公告"
+          }
+        ],
+        "note": "入口及可见招聘链接只读核验；HTTP200不等于全市各栏目/全部附件完整核验。"
+      },
+      {
+        "region": "大同",
+        "url": "https://www.dt.gov.cn/",
+        "status": 200,
+        "error": null,
+        "length": 136019,
+        "indexBodyRead": true,
+        "recruitmentLinks": [
+          {
+            "url": "https://www.dt.gov.cn/dtszf/gsgg/202612/578e37c69dd548d987c9cb95b52c99a6.shtml",
+            "title": "大同市2026年事业单位公开招聘博士研究生拟聘用人员公示（第三批）"
+          },
+          {
+            "url": "https://www.dt.gov.cn/dtszf/gsgg/202611/6db297ad005b4bf8b4ef155993cc3642.shtml",
+            "title": "大同市2026年事业单位公开招聘博士研究生体检及考察公告（第五批）"
+          },
+          {
+            "url": "https://www.dt.gov.cn/dtszf/gsgg/202611/4a195437b477429eaabc7fd9f6da09fc.shtml",
+            "title": "大同市2026年事业单位公开招聘博士研究生体检及考察公告（第四批）"
+          },
+          {
+            "url": "https://www.dt.gov.cn/dtszf/jggggkzp/bmgklist.shtml",
+            "title": "公开招聘"
+          },
+          {
+            "url": "https://www.dt.gov.cn/dtszf/jggggkzp/202612/c0533008b7a24c42b691c267b7596986.shtml",
+            "title": "大同市市直事业单位2026年公开招聘补充招聘体检及考察递补公告"
+          },
+          {
+            "url": "https://www.dt.gov.cn/dtszf/jggggkzp/202612/087202434d3541b4abc11669cedd03a1.shtml",
+            "title": "大同市市直事业单位2026年公开招聘补充招聘体检及考察公告（三）"
+          },
+          {
+            "url": "https://www.dt.gov.cn/dtszf/jggggkzp/202612/f61dc48e71b9482ca6960c0abc7e013b.shtml",
+            "title": "大同市市直事业单位2026年公开招聘补充招聘体检及考察公告（二）"
+          },
+          {
+            "url": "https://www.dt.gov.cn/dtszf/jggggkzp/202612/ac301a8eb0a344a9aeb99477c978ad5c.shtml",
+            "title": "大同市市直事业单位2026年公开招聘补充招聘体检及考察公告（一）"
+          },
+          {
+            "url": "https://www.dt.gov.cn/dtszf/jggggkzp/202612/804781c180b14c91802d1bd23ddc6fa7.shtml",
+            "title": "大同市市直事业单位2026年公开招聘补充招聘面试综合成绩公告"
+          },
+          {
+            "url": "https://www.dt.gov.cn/dtszf/jggggkzp/202612/79be6341249f43d990b218149c9b2787.shtml",
+            "title": "大同市市直事业单位2026年公开招聘补充招聘面试公告"
+          },
+          {
+            "url": "https://www.dt.gov.cn/dtszf/myzj/202611/7dda6641de9242f783ab3a374ba41865.shtml",
+            "title": "大同市司法局关于征集2027年度政府规章立法项目建议的公告"
+          },
+          {
+            "url": "https://www.dt.gov.cn/dtszf/msssjyzj/202608/a112e567553d47fbadf297bd63e843c1.shtml",
+            "title": "关于面向社会公开征集2027年大同市民生实事建议的公告"
+          },
+          {
+            "url": "https://www.dt.gov.cn/dtszf/zxqyfwzl/fwzl.shtml",
+            "title": "大同市中小企业服务专栏 中小企业政策，企业自测服务，人才培训，创新创业大赛等内容。"
+          },
+          {
+            "url": "https://www.dt.gov.cn/dtszf/jylmn/jyfw.shtml",
+            "title": "教育科研 及时、规范、集中公开义务教育信息的情况，义务教育收费标准、教育服务事项、入学政策、教师招聘等信息。"
+          },
+          {
+            "url": "https://www.dt.gov.cn/dtszf/rcscz/202212/ef749c0144534d0cb7b33905479ea12d.shtml",
+            "title": "人才市场"
+          },
+          {
+            "url": "https://www.dt.gov.cn/dtszf/sqrczf/list.shtml",
+            "title": "申请人才住房"
+          },
+          {
+            "url": "https://www.dt.gov.cn/dtszf/ylwsjksx/list.shtml",
+            "title": "医疗招聘"
+          }
+        ],
+        "note": "入口及可见招聘链接只读核验；HTTP200不等于全市各栏目/全部附件完整核验。"
+      },
+      {
+        "region": "阳泉",
+        "url": "https://rsj.yq.gov.cn/",
+        "status": 200,
+        "error": null,
+        "length": 32569,
+        "indexBodyRead": true,
+        "recruitmentLinks": [
+          {
+            "url": "https://rsj.yq.gov.cn/jycygz/202612/t20261202_2262801.html",
+            "title": "【一图看懂】求职路上多留心，避开招聘那些“坑”"
+          },
+          {
+            "url": "https://rsj.yq.gov.cn/jycygz/202609/t20260921_2241292.html",
+            "title": "【一图看懂】划重点！网络平台发布招聘信息，这..."
+          },
+          {
+            "url": "https://rsj.yq.gov.cn/zlxz/",
+            "title": "下载专区"
+          },
+          {
+            "url": "https://rsj.yq.gov.cn/xwzx/ggtz/202511/t20251126_2142341.html",
+            "title": "职业技能拔尖人才项目申报材料"
+          }
+        ],
+        "note": "入口及可见招聘链接只读核验；HTTP200不等于全市各栏目/全部附件完整核验。"
+      },
+      {
+        "region": "临汾",
+        "url": "http://rsj.linfen.gov.cn/",
+        "status": 200,
+        "error": null,
+        "length": 23595,
+        "indexBodyRead": true,
+        "recruitmentLinks": [
+          {
+            "url": "http://rsj.linfen.gov.cn/contents/763/2022.html",
+            "title": "人社服务专员入企送策聚力护航企业人才发展"
+          },
+          {
+            "url": "http://rsj.linfen.gov.cn/channels/791.html",
+            "title": "下载专区"
+          }
+        ],
+        "note": "入口及可见招聘链接只读核验；HTTP200不等于全市各栏目/全部附件完整核验。"
+      },
+      {
+        "region": "长治",
+        "url": "https://rsj.changzhi.gov.cn/",
+        "status": 200,
+        "error": null,
+        "length": 36359,
+        "indexBodyRead": true,
+        "recruitmentLinks": [
+          {
+            "url": "http://bm.wsbm.org.cn/0355cz/index.aspx",
+            "title": "长治市公安机关公开招聘警务辅助人员笔试成绩查询入口"
+          },
+          {
+            "url": "https://rsj.changzhi.gov.cn/zwxx/rsjtzgg/202612/t20261222_3297210.html",
+            "title": "长治市2026年市直事业单位公开招聘..."
+          },
+          {
+            "url": "https://rsj.changzhi.gov.cn/zwxx/rsjtzgg/202612/t20261208_3277156.html",
+            "title": "长治市2026年事业单位公开招聘补充..."
+          },
+          {
+            "url": "https://rsj.changzhi.gov.cn/zwxx/rsjtzgg/202612/t20261207_3272449.html",
+            "title": "长治市2026年事业单位公开招聘补充..."
+          },
+          {
+            "url": "https://rsj.changzhi.gov.cn/zwxx/xwhgg/202612/t20261210_3282647.html",
+            "title": "122家企业带来9230多个岗位，这场招聘会办到了心坎上！"
+          },
+          {
+            "url": "https://rsj.changzhi.gov.cn/zwxx/xwhgg/202611/t20261106_3219802.html",
+            "title": "岗位送到家门口——我市秋季专场招聘会搭起青年就业“连心桥”"
+          },
+          {
+            "url": "https://rsj.changzhi.gov.cn/zwxx/rsjtzgg/202612/t20261223_3297620.html",
+            "title": "关于征集长治市2027年第一批就业见习单位及岗位的公告"
+          },
+          {
+            "url": "https://rsj.changzhi.gov.cn/zwxx/rsjtzgg/202612/t20261222_3297210.html",
+            "title": "长治市2026年市直事业单位公开招聘补充招聘拟聘人员公示"
+          },
+          {
+            "url": "https://rsj.changzhi.gov.cn/zypx/zypxhjnjd/202607/t20260728_3190540.html",
+            "title": "2026年度太行英才计划技能领域人才项目申报..."
+          },
+          {
+            "url": "https://rsj.changzhi.gov.cn/ldlsc/qyzp/",
+            "title": "企业招聘"
+          },
+          {
+            "url": "https://rsj.changzhi.gov.cn/yjldzc/ldzc/202608/t20260821_3198201.html",
+            "title": "举案说法|法定代表人招聘的劳动者与公司是否..."
+          },
+          {
+            "url": "https://rsj.changzhi.gov.cn/yjxz/bgxz/",
+            "title": "下载专区"
+          },
+          {
+            "url": "https://rsj.changzhi.gov.cn/yjxz/bgxz/202607/t20260724_3189485.html",
+            "title": "2026年度太行英才计划技能领域人才项目申报资料下载"
+          },
+          {
+            "url": "https://rsj.changzhi.gov.cn/yjxz/bgxz/202601/t20260122_3132390.html",
+            "title": "长治市高质量发展先进集体推荐相关材料下载"
+          },
+          {
+            "url": "https://rsj.changzhi.gov.cn/yjxz/bgxz/202509/t20250919_3091807.html",
+            "title": "工伤认定相关表格下载"
+          },
+          {
+            "url": "https://rsj.changzhi.gov.cn/yjxz/bgxz/202406/t20240619_2918535.html",
+            "title": "劳动用工网上备案须知及所需表格下载"
+          }
+        ],
+        "note": "入口及可见招聘链接只读核验；HTTP200不等于全市各栏目/全部附件完整核验。"
+      },
+      {
+        "region": "省税务",
+        "url": "https://shanxi.chinatax.gov.cn/",
+        "status": 200,
+        "error": null,
+        "length": 51532,
+        "indexBodyRead": true,
+        "recruitmentLinks": [
+          {
+            "url": "https://shanxi.chinatax.gov.cn/web/list/sx-11400-582",
+            "title": "资料下载"
+          },
+          {
+            "url": "https://shanxi.chinatax.gov.cn/web/detail/sx-11400-3373-1827512",
+            "title": "【图解税收】一图了解：2027年1月1日起贵重首饰及珠宝玉石调整为零售环节征收消费税，相关征管事项有哪些新规定？"
+          },
+          {
+            "url": "https://shanxi.chinatax.gov.cn/web/detail/sx-11400-3373-1827466",
+            "title": "【图解税收】一图了解：2027年1月1日起游艇调整为零售环节征收消费税，相关征管事项有哪些新规定？"
+          },
+          {
+            "url": "https://shanxi.chinatax.gov.cn/web/detail/sx-11400-3373-1827465",
+            "title": "【图解税收】一图了解：2027年1月1日起小汽车、摩托车调整为零售环节征收消费税，相关征管事项有哪些新规定？"
+          },
+          {
+            "url": "https://shanxi.chinatax.gov.cn/web/detail/sx-11400-3373-1827256",
+            "title": "【图解税收】2027年度个税专项附加扣除信息确认即将在月底截止！一图了解如何操作"
+          },
+          {
+            "url": "https://shanxi.chinatax.gov.cn/web/detail/sx-11400-3373-1827044",
+            "title": "【图解税收】2027年1月1日起调整消费税部分品目征收环节，一图了解具体内容↓"
+          },
+          {
+            "url": "https://shanxi.chinatax.gov.cn/web/detail/sx-11400-3373-1826940",
+            "title": "【新媒体】2027年起启用新版增值税申报表！更正、注销、逾期等特殊申报这样衔接"
+          },
+          {
+            "url": "https://shanxi.chinatax.gov.cn/web/detail/sx-11400-545-1827201",
+            "title": "财政部 税务总局关于确认中国红十字会总会等群众团体2027年度—2029年度公益性捐赠税前扣除资格的公告"
+          },
+          {
+            "url": "https://shanxi.chinatax.gov.cn/web/detail/sx-11400-2345-1827511",
+            "title": "一图了解：2027年1月1日起贵重首饰及珠宝玉石调整为零售环节征收消费税，相关征管事项有哪些新规定？"
+          },
+          {
+            "url": "https://shanxi.chinatax.gov.cn/web/detail/sx-11400-2463-1827022",
+            "title": "【央视新闻联播】2027年1月1日起我国对消费税部分品目征收环节进行调整"
+          },
+          {
+            "url": "https://shanxi.chinatax.gov.cn/web/detail/sx-11400-588-1826937",
+            "title": "图解｜2027年起启用新版增值税申报表！更正、注销、逾期等特殊申报这样衔接"
+          },
+          {
+            "url": "https://shanxi.chinatax.gov.cn/web/detail/sx-11400-588-1826751",
+            "title": "图解｜2027年起启用新版增值税申报表，一图了解主要内容"
+          }
+        ],
+        "note": "入口及可见招聘链接只读核验；HTTP200不等于全市各栏目/全部附件完整核验。"
+      },
+      {
+        "region": "省财政",
+        "url": "https://czt.shanxi.gov.cn/",
+        "status": 200,
+        "error": null,
+        "length": 265503,
+        "indexBodyRead": true,
+        "recruitmentLinks": [
+          {
+            "url": "https://czt.shanxi.gov.cn/ywyq/czyw/202612/t20261225_10315549.shtml",
+            "title": "省财政厅下达2027年省级常态化帮扶资金预算指标 12-25"
+          },
+          {
+            "url": "https://czt.shanxi.gov.cn/zwgk/tzgg_49454/202612/t20261229_10320058.shtml",
+            "title": "关于2027年度省级财政支持市、县级重点水利项目前期工作拟支持项目名单的公示 12-29"
+          },
+          {
+            "url": "https://www.chinabond.com.cn/dfz/#/information/listDetail?docPubUrl=https%253A%252F%252Fwww.chinabond.com.cn%252Fxxpl%252Fywzc_fxyfxdh%252Ffxyfxdh_zqzl%252Fzkzl_dfzxxpl%252Fzdfzxxpl_xxplwj%252Fxxplwj_fxjh%252F202612%252Ft20261222_855659769.json",
+            "title": "山西省2027年一季度地方政府债券初步发行计划 12-24"
+          },
+          {
+            "url": "https://czt.shanxi.gov.cn/zwgk/tzgg_49454/202612/t20261211_10284158.shtml",
+            "title": "山西省财政厅关于提前下达2027年省级财政常态化帮扶资金（少数民族发展任务）预算指标的通知 12-11"
+          },
+          {
+            "url": "https://czt.shanxi.gov.cn/zwgk/tzgg_49454/202612/t20261211_10284149.shtml",
+            "title": "山西省财政厅 关于提前下达2027年中央财政常态化帮扶资金预算指标的通知 12-11"
+          },
+          {
+            "url": "https://czt.shanxi.gov.cn/czdt/sxdt_49469/202612/t20261229_10319906.shtml",
+            "title": "高新区财政“四抓”推进2027年部门预算编制工作 12-29"
+          }
+        ],
+        "note": "入口及可见招聘链接只读核验；HTTP200不等于全市各栏目/全部附件完整核验。"
+      },
+      {
+        "region": "运城",
+        "url": "https://www.yuncheng.gov.cn/bmzt/srsjzl/tzgg/index.shtml",
+        "status": 200,
+        "error": null,
+        "length": 40034,
+        "indexBodyRead": true,
+        "recruitmentLinks": [
+          {
+            "url": "https://www.yuncheng.gov.cn/doc/2026/12/28/653752.shtml",
+            "title": "河东英才计划技能领域人才项目申报材料"
+          },
+          {
+            "url": "https://www.yuncheng.gov.cn/doc/2026/12/22/652612.shtml",
+            "title": "运城市本级公益性岗位拟安置人员公示"
+          }
+        ],
+        "note": "入口及可见招聘链接只读核验；HTTP200不等于全市各栏目/全部附件完整核验。"
+      },
+      {
+        "region": "省审计",
+        "url": "https://sjt.shanxi.gov.cn/",
+        "status": 200,
+        "error": null,
+        "length": 139859,
+        "indexBodyRead": true,
+        "recruitmentLinks": [
+          {
+            "url": "https://sjt.shanxi.gov.cn/xwpd_279/sjxw/202612/t20261209_10282407.html",
+            "title": "省审计厅专题研究谋划“十五五”时期审计项目和2027年度审计项目计划"
+          }
+        ],
+        "note": "入口及可见招聘链接只读核验；HTTP200不等于全市各栏目/全部附件完整核验。"
+      }
+    ],
+    "excludedAnnouncements": [
+      {
+        "url": "https://www.llrc.com.cn/article/9831.html",
+        "title": "交城县事业单位补充招聘体检考察",
+        "publishedAt": "2026-12-29",
+        "reason": "仅原考生按考试成绩1:1进入体检考察，12月31日体检；不是新报名，且交城县不合地域。附表为个人综合成绩，不额外下载或统计成岗位。",
+        "attachmentsRead": false,
+        "status": 200,
+        "fullBodyRead": true,
+        "countingLevel": "公告级；不得当作一个财会岗位，嵌表维修1岗另列非财会。"
+      },
+      {
+        "url": "https://www.llrc.com.cn/article/9828.html",
+        "title": "吕梁基层医疗卫生体检考察递补",
+        "publishedAt": "2026-12-29",
+        "reason": "仅原考生放弃后的体检考察递补，不是新报名；附件为各县区体检安排，不当新财会岗位。",
+        "attachmentsRead": false,
+        "status": 200,
+        "fullBodyRead": true,
+        "countingLevel": "公告级；不得当作一个财会岗位，嵌表维修1岗另列非财会。"
+      },
+      {
+        "url": "https://www.llrc.com.cn/article/9827.html",
+        "title": "吕梁大学生乡村医生综合成绩公示",
+        "publishedAt": "2026-12-28",
+        "reason": "面试12月25日已结束，仅综合成绩公示；非新报名，且非财会。附件为成绩不下载个人名单。",
+        "attachmentsRead": false,
+        "status": 200,
+        "fullBodyRead": true,
+        "countingLevel": "公告级；不得当作一个财会岗位，嵌表维修1岗另列非财会。"
+      },
+      {
+        "url": "https://www.dt.gov.cn/dtszf/jggggkzp/202612/c0533008b7a24c42b691c267b7596986.shtml",
+        "title": "大同市直事业单位补充招聘体检考察递补",
+        "publishedAt": "2026-12-28",
+        "reason": "正文明确原考试2人递补体检，不是2个新岗位或对外新报名，不保存个人名单。",
+        "attachmentsRead": false,
+        "status": 200,
+        "fullBodyRead": true,
+        "countingLevel": "公告级；不得当作一个财会岗位，嵌表维修1岗另列非财会。"
+      },
+      {
+        "url": "https://rsj.changzhi.gov.cn/zwxx/rsjtzgg/202612/t20261223_3297620.html",
+        "title": "长治2027第一批就业见习单位及岗位征集",
+        "publishedAt": "2026-12-23",
+        "reason": "截止2027-01-23是用人单位申请见习基地及岗位的征集；正文没有具体接受求职者的财会单位岗位。3—12个月见习不是正式事业编/劳动合同招聘，不将单位征集当求职报名。",
+        "attachmentsRead": false,
+        "status": 200,
+        "fullBodyRead": true,
+        "countingLevel": "公告级；不得当作一个财会岗位，嵌表维修1岗另列非财会。"
+      },
+      {
+        "url": "https://www.llrc.com.cn/article/9821.html",
+        "title": "高校毕业生就业服务专场招聘会征集",
+        "publishedAt": "2026-12-24",
+        "reason": "12月29日9—12时会场活动已经结束，正文未列具体企业职位；附件为企业招聘简章/信息征集模板，未取得参会企业具体JD，0岗位。",
+        "attachmentsRead": false,
+        "status": 200,
+        "fullBodyRead": true,
+        "countingLevel": "公告级；不得当作一个财会岗位，嵌表维修1岗另列非财会。"
+      },
+      {
+        "url": "https://www.sxicc.ac.cn/join/bzw/202612/t20261228_8330700.html",
+        "title": "煤化所2027年度编外人员招聘生活园区服务中心",
+        "publishedAt": "2026-12-28",
+        "reason": "全文仅维修主管1岗1人，要求熟知水暖管道及配电故障、可应急值班，非财会职责。属于与山西青盛伟业人力资源公司签约的劳务派遣，不能作研究所事业编。报名2027-01-29截止，薪资表4000；不是因过期排除。岗位表嵌正文已完整读取，无需另下附件。",
+        "attachmentsRead": false,
+        "inlinePositionTableRead": true,
+        "nonFinanceConcreteRows": 1,
+        "status": 200,
+        "fullBodyRead": true,
+        "countingLevel": "公告级；不得当作一个财会岗位，嵌表维修1岗另列非财会。"
+      }
+    ],
+    "pendingLeads": [
+      {
+        "title": "2026年朔州市就业创业服务中心岗位（六十九）",
+        "url": "http://rsj.shuozhou.gov.cn/jycy/202612/t20261228_819575.html",
+        "status": 200,
+        "publishedAt": "2026-12-28",
+        "attachmentUrl": "http://rsj.shuozhou.gov.cn/jycy/202612/P020261228742462205600.doc",
+        "attachmentStatus": 200,
+        "localAttachment": "shuozhou-69.doc",
+        "attachmentBytes": 138218,
+        "bodyRead": true,
+        "attachmentContentRead": false,
+        "reason": "旧版DOC二进制下载成功，公开浏览器无法提取、当前运行时未检得可用旧DOC提取器；不能根据只有页名的正文判断单位/岗位/财会专业/2026届/市区和期限，暂不入库、不计已审岗位。"
+      },
+      {
+        "title": "2026年朔州市就业创业服务中心岗位（七十）",
+        "url": "http://rsj.shuozhou.gov.cn/jycy/202612/t20261228_819576.html",
+        "status": 200,
+        "publishedAt": "2026-12-28",
+        "attachmentUrl": "http://rsj.shuozhou.gov.cn/jycy/202612/P020261228742828702631.doc",
+        "attachmentStatus": 200,
+        "localAttachment": "shuozhou-70.doc",
+        "attachmentBytes": 127336,
+        "bodyRead": true,
+        "attachmentContentRead": false,
+        "reason": "同为旧DOC文件，未完成内容提取；不将岗位集标题当具体单位岗位，也不将未知附件统写不符。"
+      }
+    ],
+    "enterpriseLeadsTransferred": [
+      {
+        "title": "山西产投资本管理有限公司中台风控等6岗",
+        "url": "https://www.yuezhang.net/job/141305.html",
+        "reason": "第三方称太原/12月31日截止，部分专业AI预测不能作事实，已交企业分支追原，未重复计数。"
+      },
+      {
+        "title": "煤炭工业太原设计研究院集团12月26日公开选聘37人",
+        "url": "https://laohuangxuangang.com/category/%E7%85%A4%E7%82%AD%E6%8B%9B%E8%81%98%E5%9F%B9%E8%AE%AD?v=2",
+        "reason": "仅第三方索引，可能管理层，已交企业分支追原；37为人数不是适合用户37岗位。"
+      }
+    ],
+    "searchQueries": [
+      "山西 2026 12月30日 招聘 财务 事业单位 税务",
+      "山西 2026 12月29日 招聘 会计 事业单位",
+      "山西 2026 12月28日 财政 招聘 应届",
+      "太原 晋城 招聘 税务 财政 2026年12月 30日",
+      "山西 2027 公务员 公告 12月 2026 报名",
+      "中国科学院山西煤炭化学研究所生活园区服务中心2026年12月招聘",
+      "朔州2026年就业创业服务中心岗位六十九/七十"
+    ],
+    "limitations": [
+      "15主入口最终均200，只能说明入口可读，不能推出全省无招聘。",
+      "各市目前主页多为体检考察、公示、职称、补贴和政策；未取到具体当期财会岗位及资格附件闭环的不入库。财政预算、税收政策和审计培训不作为招聘。",
+      "本轮新增0，低于10是无合格证据闭环，不拿来源数、公告数、活动人数或检索方向数量充岗位。",
+      "旧6岗留存及期限由根/其他财会分支复核，本分支不因当天未搜到或动态页不可读建议删岗。"
+    ]
+  },
+  "enterpriseAudit": {
+    "date": "2026-12-30",
+    "triggerDate": "2026-12-29",
+    "profile": "finance-2026-tax-master-only",
+    "scope": "仅山西11市市区财会；2026税务硕士、团员、晋城、初会CET6。未操作地理/远端/jobs，未登录投递联系或上传。",
+    "newVerifiedFinancePositions": 2,
+    "added": [
+      {
+        "positionCategory": "内控/风控/合规",
+        "org": "山西产投资本管理有限公司",
+        "unitCategory": "山西金融投资控股集团有限公司全资子公司／省级政府投资基金管理平台",
+        "province": "山西",
+        "city": "太原",
+        "district": "未说明",
+        "type": "央国企",
+        "nature": "国有企业招聘；用人单位依法签订劳动合同并约定试用期，非事业编，实际合同主体签约前核实",
+        "headcount": "1人",
+        "major": "法律、经济、金融、财务等相关专业；税务专业是否符合需确认",
+        "degree": "本科及以上",
+        "graduateYear": "2026届可报",
+        "applyStart": "2026-12-25",
+        "applyEnd": "2026-12-31",
+        "deadline": "2026-12-31",
+        "publishedAt": "2026-12-25",
+        "assessment": "笔试+面试",
+        "politics": "未说明",
+        "hukou": "未说明",
+        "certificates": "拥有基金从业资格，或入职后一年内取得；初级会计证未单列要求",
+        "english": "未说明",
+        "age": "40周岁以下（1987年1月1日后出生，原公告口径）",
+        "salary": "未说明；不采用第三方薪资和集团高管薪酬作岗位待遇",
+        "salaryMin": null,
+        "match": "可尝试",
+        "important": [
+          "已读取原招聘专站长图公告及附件1的校园招聘表。本岗接受2026应届毕业生及2年择业期内未落实工作单位者。用户须确认本人未落实工作单位/应届身份，不能假定2026毕业自动符合全部条件。",
+          "学历为研究生及以上；国内985院校及国外TOP50院校全日制本科也可报考，这是本科替代路径，不是对所有硕士施加985/TOP50硬限制。公告概述写国内外知名高校，未对硕士列具体院校清单，学校口径仍宜确认。",
+          "专业为法律、经济、金融、财务等相关专业，税务未逐字列出。税务专业是否符合需确认，不将相关专业解释为专业不限，不保证资格审核通过。",
+          "具体工作地点需确认，若在县城乡镇则不符合。岗位原表仅写太原，未写市辖区、办公地址、县乡轮岗、出差驻场强度；不能以集团或公司注册地址替代本岗定岗。",
+          "每位应聘人员只能应聘1个岗位；完成职位申请后无法修改个人资料或更改岗位。中台风控与前台业务两条仅供择一，不可当作同时报名两次机会。原图日期仅写12月31日，原专站公开配置明确12月31日23:59:59结束，建议提前完成，不压最后时刻。",
+          "基金从业资格允许入职后一年内取得，不是报名时必须持证；初级会计和六级未被列为本岗硬条件。政治素质与品行良好不等于仅党员，本岗政治面貌、户籍未单列限制，填未说明。",
+          "综合测评为笔试加面试，具体时间地点及要求以短信或邮件通知，未公布笔面权重或全线上形式。审核贯穿全过程；资料不全、关键内容不清或造假可能不予通过或取消资格。",
+          "拟录用前核身份、教育、信用风险、商业利益冲突及社会风险。须提供近3个月内三甲医院体检报告，费用自理，按公务员体检标准参照；不合格不录用。公示5个工作日。",
+          "用人单位依法签劳动合同并约定试用期，试用不胜任可解除或终止。试用时长、服务期、薪资福利、资格复审材料、递补规则未说明，不冒称事业编或金控集团本部直签。",
+          "原公告落款2026年12月24日，招聘专站发布记录12月25日；发布时间按专站记录，报名从12月25日起。原专站：https://sxctzb2026.zhaopin.com/zk/ 。咨询0351-7081900，法定工作日9:00—11:30、14:30—17:30。本次未联系、登录、提交或上传个人资料。"
+        ],
+        "sourceTitle": "山西产投资本管理有限公司2026年度公开招聘公告（原招聘专站长图及附件1校园招聘表）",
+        "addedAt": "2026-12-30",
+        "url": "https://sxctzb2026.zhaopin.com/zk/#/notice_new?prantMenuid=f9dca1fc48e6219e8c148b5cee7fd4aa",
+        "id": "sxct-2026-campus-middle-risk-control",
+        "title": "中台风控岗（校园招聘，2026届可报）",
+        "summary": "省属金控全资基金管理企业校园中台风控1人，负责业务风险控制、合规、项目风险建议及交易文件审核。2026应届和2年择业未落实人员可报，研究生可；税务是否按经济财务相关专业认可、市区定岗须确认。基金从业可入职一年内取得，12月31日截止，限一岗，笔试加面试，薪资未公布。"
+      },
+      {
+        "positionCategory": "基金管理/投资管理/资产管理",
+        "org": "山西产投资本管理有限公司",
+        "unitCategory": "山西金融投资控股集团有限公司全资子公司／省级政府投资基金管理平台",
+        "province": "山西",
+        "city": "太原",
+        "district": "未说明",
+        "type": "央国企",
+        "nature": "国有企业招聘；用人单位依法签订劳动合同并约定试用期，非事业编，实际合同主体签约前核实",
+        "headcount": "1人",
+        "major": "法律、经济、金融、财务或理工科等相关专业；税务专业是否符合需确认",
+        "degree": "本科及以上",
+        "graduateYear": "2026届可报",
+        "applyStart": "2026-12-25",
+        "applyEnd": "2026-12-31",
+        "deadline": "2026-12-31",
+        "publishedAt": "2026-12-25",
+        "assessment": "笔试+面试",
+        "politics": "未说明",
+        "hukou": "未说明",
+        "certificates": "拥有基金从业资格，或入职后一年内取得；初级会计证未单列要求",
+        "english": "未说明",
+        "age": "40周岁以下（1987年1月1日后出生，原公告口径）",
+        "salary": "未说明；不采用第三方薪资和集团高管薪酬作岗位待遇",
+        "salaryMin": null,
+        "match": "可尝试",
+        "important": [
+          "已读取原招聘专站长图公告及附件1的校园招聘表。本岗接受2026应届毕业生及2年择业期内未落实工作单位者。用户须确认本人未落实工作单位/应届身份，不能假定2026毕业自动符合全部条件。",
+          "学历为研究生及以上；国内985院校及国外TOP50院校全日制本科也可报考，这是本科替代路径，不是对所有硕士施加985/TOP50硬限制。公告概述写国内外知名高校，未对硕士列具体院校清单，学校口径仍宜确认。",
+          "专业为法律、经济、金融、财务等相关专业，税务未逐字列出。税务专业是否符合需确认，不将相关专业解释为专业不限，不保证资格审核通过。",
+          "具体工作地点需确认，若在县城乡镇则不符合。岗位原表仅写太原，未写市辖区、办公地址、县乡轮岗、出差驻场强度；不能以集团或公司注册地址替代本岗定岗。",
+          "每位应聘人员只能应聘1个岗位；完成职位申请后无法修改个人资料或更改岗位。中台风控与前台业务两条仅供择一，不可当作同时报名两次机会。原图日期仅写12月31日，原专站公开配置明确12月31日23:59:59结束，建议提前完成，不压最后时刻。",
+          "基金从业资格允许入职后一年内取得，不是报名时必须持证；初级会计和六级未被列为本岗硬条件。政治素质与品行良好不等于仅党员，本岗政治面貌、户籍未单列限制，填未说明。",
+          "综合测评为笔试加面试，具体时间地点及要求以短信或邮件通知，未公布笔面权重或全线上形式。审核贯穿全过程；资料不全、关键内容不清或造假可能不予通过或取消资格。",
+          "拟录用前核身份、教育、信用风险、商业利益冲突及社会风险。须提供近3个月内三甲医院体检报告，费用自理，按公务员体检标准参照；不合格不录用。公示5个工作日。",
+          "用人单位依法签劳动合同并约定试用期，试用不胜任可解除或终止。试用时长、服务期、薪资福利、资格复审材料、递补规则未说明，不冒称事业编或金控集团本部直签。",
+          "原公告落款2026年12月24日，招聘专站发布记录12月25日；发布时间按专站记录，报名从12月25日起。原专站：https://sxctzb2026.zhaopin.com/zk/ 。咨询0351-7081900，法定工作日9:00—11:30、14:30—17:30。本次未联系、登录、提交或上传个人资料。",
+          "职责为基金管理、项目发掘、立项、尽职调查、投资方案报批及投后跟踪。原文未明确销售、拉客户或招商业绩指标；须确认是否有募资/项目开发指标及出差，不能把前台一律视为财务核算，也不能保证无业务压力。"
+        ],
+        "sourceTitle": "山西产投资本管理有限公司2026年度公开招聘公告（原招聘专站长图及附件1校园招聘表）",
+        "addedAt": "2026-12-30",
+        "url": "https://sxctzb2026.zhaopin.com/zk/#/notice_new?prantMenuid=f9dca1fc48e6219e8c148b5cee7fd4aa",
+        "id": "sxct-2026-campus-fund-investment-business",
+        "title": "前台业务岗（基金管理/项目尽调，校园招聘）",
+        "summary": "校园前台业务1人，实际为基金管理、项目发掘尽调、投资报批和投后跟踪，不是柜台或会计核算；原文未列销售指标。2026应届及2年择业未落实可报，税务相关专业与太原具体市区须确认。基金从业可入职一年内取得，限一岗，12月31日截止，笔试加面试。"
+      }
+    ],
+    "patches": [],
+    "removed": [],
+    "newHardExcludedFinancePositionCount": 2,
+    "newExcludedAnnouncementBatches": 0,
+    "unchangedExistingJobs": [
+      {
+        "id": "citcc-shanxi-xiaodian-finance-campus-2027",
+        "url": "https://wejob.chinatelecom.com.cn/wt/TELE/web/mode400/position/detail?recruitType=1&postId=141015",
+        "status": 200,
+        "apiCode": "00",
+        "apiStatus": 1,
+        "fullBodyRead": true,
+        "result": "官方直接完整JSON仍2026及2027硕士应届、太原小店、中国通信建设集团山西通信服务分公司财务岗；会计财管审计等相关未逐字税务仍需确认。发布2026-09-23、Salary空、截止和考核合同未写，无字段变化。非中国电信太原分公司，第三方AI误标不采。"
+      },
+      {
+        "id": "ccgc-first-bureau-environment-taiyuan-accountant-2027-window-2026",
+        "url": "http://dyktj.ccgc.cn/e/action/ShowInfo.php?classid=110&id=48568",
+        "status": null,
+        "fullBodyRead": false,
+        "attachment": "http://dyktj.ccgc.cn/d/file/p/2026/11-19/4fbb7c4a2675f8ca10034e6c42d79a88.xls",
+        "attachmentFreshRead": false,
+        "result": "原正文/XLS各16秒超时，保留11月29日原文附件闭环及2027-03-31截止，不以失败删。2026择业未落实、税务相关、市区驻场、合同须确认。国聘另版或第三方2027-only/5月31不能覆盖本批。"
+      }
+    ],
+    "newSourceEvidence": {
+      "reportDate": "2026-12-30",
+      "originalNoticeUrl": "https://sxctzb2026.zhaopin.com/zk/#/notice_new?prantMenuid=f9dca1fc48e6219e8c148b5cee7fd4aa",
+      "publicNoticeApi": "https://zkapi.zhaopin.com/zhaokao/api/site/portal/pc/cms-menu/listArticleByMenuId?menuId=f9dca1fc48e6219e8c148b5cee7fd4aa",
+      "originalImageUrl": "https://offer-oss.zhaopin.com/sz-zhaokao/png/2026/12/25/11070914593157211921/97518fff02d248f086e2f54daf729b7e.png",
+      "imageLocal": "sxct-notice.png",
+      "originalAttachmentUrl": "https://offer-oss.zhaopin.com/sz-zhaokao/docx/2026/12/24/10237219540215885101/3ed8ea4cae4c4b429307f05c073554b7.docx",
+      "attachmentLocal": "sxct-positions.docx",
+      "noticeFullImageRead": true,
+      "allFourAttachmentRowsRead": true,
+      "noticeSignedDate": "2026-12-24",
+      "portalPublishedAt": "2026-12-25 17:00:53",
+      "portalConfig": {
+        "siteName": "山西产投资本管理有限公司2026年公开招聘",
+        "siteUrl": "https://sxctzb2026.zhaopin.com",
+        "applyStart": "2026-12-25T00:00:00",
+        "applyEnd": "2026-12-31T23:59:59",
+        "applyLimit": 1,
+        "inApplyStart": true,
+        "inApplyEnd": true
+      },
+      "groupIdentity": {
+        "pageUrl": "https://www.shanxifh.com/publicpage?from=4&id=0&detail=4304",
+        "publicApi": "https://www.shanxifh.com/dev-api/website/homepage/getArticleById/4304",
+        "body": "山西产投资本管理有限公司成立于2020年03月，注册资本30亿元。集团官网4304说明其为山西金控服务全省重大项目的投资平台；全资子公司身份直接依据本次招聘原长图公告，不声称4304正文写了全资。",
+        "authorizationNote": "原招聘长图自己写明公告发布于山西产投公众号、智联招聘网站及公众号，报名指定sxctzb2026.zhaopin.com；没有取得金控集团官网该次招聘直链，勿声称取得。"
+      },
+      "postRows": [
+        {
+          "table": "校园",
+          "serial": 1,
+          "title": "中台风控岗",
+          "count": 1,
+          "location": "太原",
+          "major": "法律、经济、金融、财务等相关专业",
+          "degree": "研究生及以上（国内985/国外TOP50全日制本科也可）",
+          "year": "2026应届及2年择业期未落实",
+          "certificate": "基金从业已有或入职一年内取得",
+          "duties": "省属金控全资基金管理企业校园中台风控1人，负责业务风险控制、合规、项目风险建议及交易文件审核。2026应届和2年择业未落实人员可报，研究生可；税务是否按经济财务相关专业认可、市区定岗须确认。基金从业可入职一年内取得，12月31日截止，限一岗，笔试加面试，薪资未公布。"
+        },
+        {
+          "table": "校园",
+          "serial": 2,
+          "title": "前台业务岗",
+          "count": 1,
+          "location": "太原",
+          "major": "法律、经济、金融、财务或理工科等相关专业",
+          "degree": "同上",
+          "year": "同上",
+          "certificate": "同上",
+          "duties": "校园前台业务1人，实际为基金管理、项目发掘尽调、投资报批和投后跟踪，不是柜台或会计核算；原文未列销售指标。2026应届及2年择业未落实可报，税务相关专业与太原具体市区须确认。基金从业可入职一年内取得，限一岗，12月31日截止，笔试加面试。"
+        },
+        {
+          "table": "社招",
+          "serial": 3,
+          "title": "中台风控岗",
+          "count": 1,
+          "location": "太原",
+          "major": "法律、经济、金融、财务等相关专业",
+          "hardExperience": "私募股权投资基金领域5年以上相关工作经验，并拥有基金从业资格",
+          "decision": "排除：用户无该5年经历，不把校园资格套用社招"
+        },
+        {
+          "table": "社招",
+          "serial": 4,
+          "title": "前台业务岗",
+          "count": 1,
+          "location": "太原",
+          "major": "法律、经济、金融、财务或理工科等相关专业",
+          "hardExperience": "5年以上基金管理、股权投资、投资银行、行业研究相关工作经验，并拥有基金从业资格",
+          "decision": "排除：用户无该5年经历"
+        }
+      ],
+      "limitations": [
+        "DOCX原附件以完整结构提取两表四岗，本分支未输出编辑后的Word文件，不声称进行了Word内人工排版核验。",
+        "该新源采用原招聘专站而非第三方条目，第三方AI专业/6岗标签未采用。"
+      ]
+    },
+    "excludedSpecificPositions": [
+      {
+        "org": "山西产投资本管理有限公司",
+        "title": "中台风控岗（社会招聘）",
+        "headcount": 1,
+        "source": "https://sxctzb2026.zhaopin.com/zk/#/notice_new?prantMenuid=f9dca1fc48e6219e8c148b5cee7fd4aa",
+        "attachment": "https://offer-oss.zhaopin.com/sz-zhaokao/docx/2026/12/24/10237219540215885101/3ed8ea4cae4c4b429307f05c073554b7.docx",
+        "reason": "私募股权投资基金领域5年以上相关工作经验，并拥有基金从业资格",
+        "decision": "排除：用户无该5年经历，不把校园资格套用社招"
+      },
+      {
+        "org": "山西产投资本管理有限公司",
+        "title": "前台业务岗（社会招聘）",
+        "headcount": 1,
+        "source": "https://sxctzb2026.zhaopin.com/zk/#/notice_new?prantMenuid=f9dca1fc48e6219e8c148b5cee7fd4aa",
+        "attachment": "https://offer-oss.zhaopin.com/sz-zhaokao/docx/2026/12/24/10237219540215885101/3ed8ea4cae4c4b429307f05c073554b7.docx",
+        "reason": "5年以上基金管理、股权投资、投资银行、行业研究相关工作经验，并拥有基金从业资格",
+        "decision": "排除：用户无该5年经历"
+      }
+    ],
+    "officialScopeChecks": [
+      {
+        "url": "https://gzw.shanxi.gov.cn/xwfb/gqzp/",
+        "status": 200,
+        "result": "完整栏目最新12/03太重拟录用及10月旧批，无所见24日后新原招聘，不把公示当报名。"
+      },
+      {
+        "url": "https://zp.tz.com.cn:10443/recruit",
+        "status": 200,
+        "result": "D-HR前端壳，未完整具体财务JD，不晋级不判撤回。"
+      },
+      {
+        "url": "https://www.jnkgjtnews.com/",
+        "status": 200,
+        "result": "正常当日新闻，无所见新具体财会JD，不从经营成本报道推招聘。"
+      },
+      {
+        "url": "https://jnkgmy.jnkgjtnews.com/",
+        "status": 200,
+        "result": "正常12/30新闻，所见地测勘探内部招聘结果不是对外新财会；旧内部物流不重计。"
+      },
+      {
+        "url": "https://www.chinaluan.com/",
+        "status": 200,
+        "result": "95字节空响应，未有效正文，不当无岗。"
+      },
+      {
+        "url": "https://www.sxjkjt.com.cn/",
+        "status": 200,
+        "result": "通知仍课题申报及7月校招结果/5月原批；不重计旧230人。"
+      },
+      {
+        "url": "https://hskj.sedin.com.cn/hr/campus",
+        "status": 200,
+        "fullBodyRead": true,
+        "result": "16类工程技术商务岗位无财会；同旧表不计新增硬排。"
+      },
+      {
+        "url": "https://hskj.sedin.com.cn/hr/social",
+        "status": 200,
+        "fullBodyRead": true,
+        "result": "2025/11/13—27施工及HSE经理、10年经验，旧非财会不计新硬排。"
+      },
+      {
+        "url": "https://jzpi.cn/rencaiyinjin/",
+        "status": 200,
+        "result": "栏目复查，原12/8截止/10限原取消缴费岗改报已于24日筛过，不再计新排除。"
+      },
+      {
+        "url": "https://www.shanxifh.com/",
+        "status": 200,
+        "result": "动态壳，正常公开API核到产投身份；本批专站图自身注明指定报名网址，全文图与原附件已取得，无登录/签名/加密处理。"
+      }
+    ],
+    "pendingLeads": [
+      {
+        "title": "太重财务管理",
+        "leadUrl": "https://jinliqiuzhi.com/jobs/583143.html",
+        "originalAttempt": "https://zp.tz.com.cn:10443/recruit",
+        "reason": "第三方2026/27、税务明确、CET4、太原，原具体JD未闭环；不晋级。科大专场仅科大不能套用户。"
+      },
+      {
+        "title": "中国电信山西总批",
+        "leadUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/4/3114/470859089738752",
+        "reason": "第三方称2026未就业/2027，尚无141015之外新具体市区财务原岗，不把11市140县区批次当岗。"
+      },
+      {
+        "title": "煤炭工业太原设计研究院选聘",
+        "leadUrl": "https://www.fenbi.com/page/fenxiaozhaokaodetail/32/3114/471383006542848",
+        "reason": "第三方23岗37人、12/25—1/11，未取得原完整正文及岗位表，不能入库，不计硬排。"
+      },
+      {
+        "title": "国药运城会计、太钢成本税务、赛鼎费用审计",
+        "reason": "原具体JD/2026届/税务/实际市区/期限未闭环，不晋级。"
+      }
+    ],
+    "countingNotes": [
+      "新增2校园岗位各1人但每人限1岗，2社会同名岗位5年经验硬排。",
+      "旧批与结果公示不重计；未读附件37人不计具体硬排。",
+      "旧2央国企无实质变化，原站失败沿证据保留；未知期限不保证永久在招。"
+    ]
+  },
+  "bankAudit": {
+    "date": "2026-12-30",
+    "checkedAtUtc": "2026-12-30T01:26:02Z",
+    "scope": "独立财会用户：2026年7月税务硕士、共青团员、晋城户籍、初级会计师及英语六级；只收山西11设区市市区/市辖区，不收县、县级市、乡镇。不使用地理用户的本科、2027届、研究经历；不推定学历境内外、既有全职工作经历。",
+    "baseline": "outputs/daily-2026-12-29/finance/jobs-before.json；另对照12月24日bank-audit.json，不重复计旧排除",
+    "institutionsChecked": 10,
+    "newVerifiedJobs": 0,
+    "candidates": [],
+    "patches": [],
+    "removed": [],
+    "changedExistingJobs": 0,
+    "newHardExcludedSpecificJobs": 0,
+    "retained": [
+      {
+        "id": "nci-shanxi-linfen-compliance-risk-j16809-campus-open",
+        "url": "https://nci.zhiye.com/zpdetail/621152405",
+        "httpStatus": 200,
+        "length": 24783,
+        "fullSpecificJDRead": true,
+        "attachmentNeeded": false,
+        "decision": "保留原备选；资格、职责、薪酬、截止未实质变化，不累加无变化日报备注。",
+        "verified": {
+          "title": "山西分公司-合规与风控岗(J16809)",
+          "category": "校园招聘",
+          "workNature": "全职",
+          "headcount": "若干",
+          "salary": "面议",
+          "publishedAt": "2026-10-12",
+          "deadline": null,
+          "location": "山西省-临汾市",
+          "degree": "全日制本科及以上应届毕业生",
+          "major": "法学、金融、保险、财务管理等相关专业"
+        },
+        "pending": "毕业年份/择业期定义未写，2026届是否受理、税务是否相关、临汾具体市区及合同主体须确认。具体工作地点需确认，若在县城乡镇则不符合。",
+        "duties": "风险识别、资料报送、自查整改及风控/反洗钱台账和档案，兼会议纪要、收文登记、督办等行政辅助。原文未列销售或保险业绩指标，不保证后续无兼岗。",
+        "applicationCaution": "页面有申请入口不等于缺额仍在、登录可受理或资格通过；未登录、联系、投递。"
+      }
+    ],
+    "sourceChecks": [
+      {
+        "org": "晋商银行",
+        "url": "https://www.jshbank.com/jsyh/index/jssy/gsgg/index.html",
+        "httpStatus": 200,
+        "length": 338686,
+        "read": "原通知列表及首页",
+        "finding": "本轮列表最新12月25日元旦营业网点安排，不是招聘；最新招聘相关12月15日社会招聘拟录用结果。12月24日已核条目不重复算新增。"
+      },
+      {
+        "org": "晋商银行",
+        "url": "https://www.jshbank.com/jsyh/index/jssy/gsgg/38133.html",
+        "httpStatus": 200,
+        "bodyRead": true,
+        "publishedAt": "2026-12-15",
+        "finding": "拟录用39人公示（16日至22日），非新开放报名。未读取个人名单附件，资格排除不需要下载个人名单。"
+      },
+      {
+        "org": "晋商银行",
+        "url": "https://www.jshbank.com/jsyh/index/jssy/gsgg/38012.html",
+        "httpStatus": 200,
+        "bodyRead": true,
+        "publishedAt": "2026-07-30",
+        "deadline": "2026-08-06",
+        "finding": "旧社会招聘客户经理65人，明确2年以上金融或企业财务劳动合同经历，已截止；不以65人当65条财会岗位，也不算本日新岗位硬排。"
+      },
+      {
+        "org": "晋商银行",
+        "url": "https://www.jshbank.com/jsyh/index/jssy/gsgg/37631.html",
+        "httpStatus": 200,
+        "bodyRead": true,
+        "publishedAt": "2025-10-29",
+        "deadline": "2025-11-11",
+        "finding": "题名2026校园招聘但实际2025年10—11月网报，已截止，不能按2026年度标题当当前校招。岗位人数以正文图片呈现，本次未逐行核图，不作逐岗排除数。"
+      },
+      {
+        "org": "山西银行",
+        "url": "https://www.shxibank.com/sxyh/jrsc/gszp/index.shtml",
+        "directGet": "fetch failed",
+        "alternateDirectGet": "https://www.shxibank.com/亦fetch failed",
+        "webRead": "同一原站人才页通过网页工具可读，总记录数0",
+        "finding": "该公开栏本次显示0条，不等于其他渠道或全行绝无招聘；未得到当前山西财会具体JD，不晋级不据直连失败下架。"
+      },
+      {
+        "org": "山西证券",
+        "url": "https://job.sxzq.com/job/",
+        "httpStatus": 200,
+        "length": 755,
+        "finding": "正确招聘门户仍仅标题前端壳。第三方费用岗/业务核算岗显示旧10月截止或口径不一，原门户当前具体JD、税务认可、市区及现受理未闭环，不借第三方条件入库。"
+      },
+      {
+        "org": "中国太保",
+        "url": "https://www.cpic.com.cn/aboutUs/rlzy/ygzp/",
+        "httpStatus": 200,
+        "length": 28325,
+        "finding": "员工招聘导航可读，未取得山西财务/税务/内控具体原JD；不把导航或其他省岗位当新增。"
+      },
+      {
+        "org": "中国太平",
+        "url": "https://cntaiping.zhiye.com/social/jobs/cf13ee1a-0e01-4469-b32e-69b80e4f0a6d",
+        "httpStatus": 200,
+        "length": 18760,
+        "finding": "人才招聘官网仅前端壳，未取得具体资格正文；不假定工作年限或依据第三方硬排。"
+      },
+      {
+        "org": "中国长城资产",
+        "url": "https://www.gwamcc.com/JobDatetal.aspx?liName=129&ID=79462",
+        "httpStatus": 200,
+        "length": 17001,
+        "bodyRead": true,
+        "publishedAt": "2026-12-01",
+        "deadline": "2026-12-27",
+        "finding": "原总公告完整核读，报名已于27日结束，不能继续作为开放机会。境内为2027年1—7月毕业，境外为2026年1月至2027年7月且初就业，不能混用境内外窗口。本批山西具体岗位此前未闭环也未入库，因此不是现库下架1条，不计新财会具体岗硬排。"
+      },
+      {
+        "org": "民生人寿",
+        "url": "https://minshenglife.zhaopin.com/",
+        "httpStatus": 403,
+        "length": 162,
+        "schoolLead": "https://sxgcxy.bysjy.com.cn/detail/career?id=720160",
+        "schoolGet": 200,
+        "schoolLength": 107091,
+        "finding": "指定雇主门户403，高校宣讲原页面只动态模板。本地既有审计中的后援10—20人是人资/财务/合规/行政混池，不能把场次或混池人数当山西具体财务岗位。未闭环当前2026、专业、市区，不晋级。"
+      },
+      {
+        "org": "山西金融租赁",
+        "url": "https://www.leasing.com.cn/main/home/index.shtml",
+        "directGet": "fetch failed",
+        "finding": "雇主首页仍访问失败。本地12月24日审计已核第三方12月23—29第二次社招只高级客户经理1人，现已过29日，不是目标财会；未追得本批雇主正文，仍不把该未闭环非财会岗计硬排或入库。"
+      },
+      {
+        "org": "中国人保寿险",
+        "url": "https://picc.zhiye.com/campus/detail?jobAdId=c74db9ae-81fc-4e49-84b8-5d44f435a111",
+        "httpStatus": 200,
+        "length": 236933,
+        "finding": "已从第三方预算管理岗追到官方具体URL，但本轮原站正文仅“中国人民保险招聘”壳，岗位与总对象、2026届认定未完整闭环。保留1条新待核线索，不写jobs.json。"
+      }
+    ],
+    "pendingNewSpecificClues": [
+      {
+        "title": "人保寿险-山西省分公司-综合类-预算管理岗-2027届校招",
+        "thirdParty": "https://jobs.opennash.com/companies/picc/jobs/c3596a93665d25feafeb/",
+        "officialUrl": "https://picc.zhiye.com/campus/detail?jobAdId=c74db9ae-81fc-4e49-84b8-5d44f435a111",
+        "thirdPartyLocation": "太原",
+        "thirdPartyMajor": "会计、财务管理、统计、经济等相关",
+        "decision": "仅线索，不晋级",
+        "reason": "官方具体页仅动态壳，2026届是否受理、专业认可、截止及市区未闭环。不能借其他省人保或集团境外2026窗口替代本岗审核；第三方active标签不证明当前有效。"
+      }
+    ],
+    "searchCoverage": [
+      "晋商/山西银行原官网、证券招聘门户、新华/太保/太平/民生招聘渠道、长城资产原总公告、山西金融租赁官网",
+      "定向搜索12月24日后银行/证券/保险/金融财会及2026毕业窗口；未找到可完整核验新增不等于全省无岗位"
+    ],
+    "countingNotes": [
+      "本分支新增0、字段实质变化0、下架0；保留新华原1条备选，十家机构不是十个岗位。",
+      "新已核具体财会岗硬排0；旧截止批次、结果公告、失败网页、动态壳及非财会线索不混入新岗位排除数量。",
+      "长城27日已截止为线索状态变化，但从未进入现6条jobs，不能编造下架数。",
+      "部分原站仅壳或访问失败，完整覆盖受限；不据此删除既有有效岗位或宣称没有机会。",
+      "未使用另一人物的本科学校、届别或研究；未登录、注册、联系招聘方、发送或上传个人材料。"
+    ]
+  },
+  "rootAudit": {
+    "date": "2026-12-30",
+    "profile": "finance-2026-tax-master-shanxi-urban",
+    "scope": "仅财会公共招聘，未使用地理2027及本科学历条件；地理已先独立提交读回后才读取财会旧库",
+    "existingChecks": [
+      {
+        "id": "hechuang-taiyuan-accounting-assistant-open",
+        "url": "https://www.hcfhy.cn/a-job.asp",
+        "status": 200,
+        "completeBodyRead": true,
+        "decision": "retain_unchanged",
+        "reason": "会计助理完整正文仍接受优秀应届，财会相关，含客户复购；2026税务/实际市区/当前缺额及合同待确认，不更新未变字段或追加重复日记。"
+      },
+      {
+        "id": "tianyang-taiyuan-tax-firm-assistant-2026",
+        "url": "https://www.tianyangtax.net/call/call05",
+        "detailUrl": "https://www.tianyangtax.net/callindex/calldetail/",
+        "status": 200,
+        "completeBodyRead": true,
+        "decision": "retain_unchanged",
+        "reason": "太原校园主表税助2人，共用详情2026硕且逐字接受税务；同地区关联表1人旧冲突未解决，当前缺额及出差市区待确认。"
+      },
+      {
+        "id": "tianyang-taiyuan-accounting-firm-assistant-2026",
+        "url": "https://www.tianyangtax.net/call/call05",
+        "detailUrl": "https://www.tianyangtax.net/callindex/calldetail/",
+        "status": 200,
+        "completeBodyRead": true,
+        "decision": "retain_unchanged",
+        "reason": "太原校园主表会计助1人，完整共用详情2026硕、计算机及会计相关，税务/出差市区及法人待确认。"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.sxicpa.org.cn/view.php?nav=36",
+        "status": 200,
+        "length": 31189,
+        "result": "最新12/28中兴华，追新简章"
+      },
+      {
+        "url": "https://www.tianyangtax.net/call/call05",
+        "status": 200,
+        "length": 59033,
+        "result": "原文可读、未见旧岗位资格变化"
+      },
+      {
+        "url": "https://www.hcfhy.cn/a-job.asp",
+        "status": 200,
+        "length": 25964,
+        "result": "原文可读、未见旧岗位资格变化"
+      },
+      {
+        "url": "https://www.tianyangtax.net/callindex/calldetail/",
+        "status": 200,
+        "length": 66163,
+        "result": "原文可读、未见旧岗位资格变化"
+      },
+      {
+        "url": "https://www.sxcta.com.cn/Membership_job/21.html",
+        "status": 200,
+        "length": 111462,
+        "result": "最新2025-09-10，历史公告不当本年有效新岗"
+      }
+    ],
+    "newAnnouncementLeads": [
+      {
+        "title": "中兴华会计师事务所山西分所招聘启事",
+        "publishedAt": "2026-12-28",
+        "url": "https://www.sxicpa.org.cn/view.php?nid=12858",
+        "status": 200,
+        "completeBodyRead": true,
+        "sourceLevel": "省注册会计师协会刊载企业简章；尚未在原单位官网取得本批山西具体JD",
+        "concretePostRows": 3,
+        "assistant": {
+          "title": "审计助理",
+          "headcount": "15—20名",
+          "degree": "本科及以上",
+          "major": "会计、审计、财务管理等相关专业优先",
+          "graduateYear": "应届生优先，2026届仍受理需确认",
+          "salary": "4k—6k及五险一金/补贴；未写税前口径，不当固定税前下限",
+          "deadline": null,
+          "location": "联络地址太原小店区龙城大街文旅大厦B11，非实际驻场地点保证",
+          "important": "年审季尽快到岗、现场审计与出差；原页面出差词含乱码且可辨省外，范围/周期和市区常驻须核清；税务是否相关、用工主体和当前缺额未明确",
+          "decision": "pending_not_promoted",
+          "reason": "原单位当期山西具体岗位未追得，2026届和出差地域底线未确认，不以协会线索直接补入已核验库"
+        },
+        "otherPositions": [
+          {
+            "title": "项目经理",
+            "headcount": 6,
+            "reason": "硬限事务所3—4年、独立带队1—2年、CPA相关资格；不适合已知应届用户"
+          },
+          {
+            "title": "高级项目经理",
+            "headcount": 1,
+            "reason": "硬限8年事务所及CPA执业资格；不适合已知应届用户"
+          }
+        ],
+        "originalEmployerCheck": {
+          "url": "http://www.zxhcpa.com.cn/aboutus.aspx?tid=52",
+          "status": 200,
+          "decodedAs": "gb18030",
+          "reason": "已正常读取原单位人才页及导航，仅总所北京旧经验岗位，未取得12/28山西简章；不得用总所北京条件覆盖山西岗位。HTTPS失败而HTTP200，不说整站不可读。"
+        }
+      }
+    ],
+    "otherPending": [
+      {
+        "title": "信永中和太原审计员及助理",
+        "url": "https://www.sxicpa.org.cn/view.php?nid=12820",
+        "status": 200,
+        "reason": "原企业简章由协会刊，总所当期JD/2026税务准入未闭环；2年经验只属于高级审计岗，不套助理；后续自备电脑到分所网笔，非全线上。沿旧线索，不新计。"
+      },
+      {
+        "title": "立信山西审计助理",
+        "url": "https://www.sxicpa.org.cn/view.php?nid=12765",
+        "status": 200,
+        "reason": "全日制二本以上会计经济审计计算机相关本科、12人，2026/税务及财会用户本科资料未明确，不借用地理人物学历。沿旧线索。"
+      },
+      {
+        "title": "中证天通山西审计助理",
+        "url": "https://www.zzttcpa.com/jobs.html",
+        "status": 200,
+        "reason": "完整原单位山西段接受财会审计应届+事务所实习+初会+出差，综合4—8k含绩效；门户顶部校园仍2022，未核明当前2026受理，不把历史页面当新有效岗位。"
+      }
+    ],
+    "searches": [
+      "山西 税务师事务所 招聘 2026 12月 2026届",
+      "山西 会计师事务所 招聘 2026 12月29日",
+      "山西 财务 会计 招聘 2026 12月30日 应届",
+      "site.sxicpa.org.cn 招聘 2026 12月",
+      "中兴华 山西 2026-12-28 招聘"
+    ],
+    "added": 0,
+    "changed": 0,
+    "removed": 0,
+    "newHardExcludedVerifiedPosts": 0,
+    "note": "新协会简章3岗分别记录，2经验不符只是线索级甄别，不冒称已取得原单位本批公告的2条正式已核排除；旧CPA和税协线索不重复计新增排除。",
+    "independentNewEmployerVerification": {
+      "noticeFullImageRead": true,
+      "positionsDocxAllTablesRead": true,
+      "readMethod": "Bundled python-docx native paragraph/table extraction plus original full announcement image inspection; no authored or altered Word document",
+      "positionsTables": 2,
+      "positionsRows": 4,
+      "campusRows": 2,
+      "socialRows": 2,
+      "publicSiteApi": [
+        {
+          "url": "https://zkapi.zhaopin.com/zhaokao/api/site/portal/pc/site",
+          "status": 200,
+          "data": {
+            "code": 200,
+            "success": true,
+            "msg": "请求成功",
+            "data": {
+              "id": "08a3eb0e95b0af0e849df877d85b6f24",
+              "siteName": "山西产投资本管理有限公司2026年公开招聘",
+              "siteUrl": "https://sxctzb2026.zhaopin.com",
+              "siteLogo": "",
+              "siteBanner": "",
+              "seoTitle": "",
+              "seoKeywords": "",
+              "seoDescription": "",
+              "status": 1,
+              "applyLimit": 1,
+              "applyLimitRule": "{\"limitNum\":\"1\"}",
+              "functionList": [
+                20,
+                30,
+                8,
+                10
+              ],
+              "themeColor": "#2C6DFC",
+              "buttonColor": "#587cf7",
+              "menuColor": "#587cf7",
+              "columnTitleColor": "#587cf7",
+              "articleTitleColor": "#587cf7",
+              "jobNameColor": "#587cf7",
+              "siteResource": {
+                "startUsePeriod": "2026-12-24",
+                "endUsePeriod": "2027-03-24",
+                "inEndUsePeriod": true
+              },
+              "applyStart": "2026-12-25T00:00:00",
+              "applyEnd": "2026-12-31T23:59:59",
+              "inApplyStart": true,
+              "inApplyEnd": true,
+              "inApplyQuery": true,
+              "disableTime": "2027-03-24",
+              "weiCe": 0,
+              "loginMode": 2,
+              "updateLoginMode": false,
+              "moneyMode": 10,
+              "verifyFile": false,
+              "applySubmitMessage": "每位报名人员仅限选报一个岗位，确认报名正式提交后，将无法修改个人资料或更改应聘岗位，请谨慎操作。\n请确认填写的报名表信息准确无误？\n点击【确认报名】将正式提交！\n点击【返回修改】可重新填报！",
+              "applyQueryStart": "2026-12-24T00:00:00",
+              "applyQueryEnd": "2027-03-24T00:00:00",
+              "serviceHotline": "",
+              "applyCancelLimit": "[]",
+              "homePageShow": "[10,20,30]",
+              "loginType": "[1,2,3]",
+              "sysGradeType": "20",
+              "portalShowApplyStatus": "[1,2,3,6]",
+              "openApplyWishTag": 0,
+              "customText": {
+                "applyText": "报名"
+              },
+              "faqHistoryVisible": false,
+              "registrationPromptBefore": false,
+              "urgentNoticeStatus": false,
+              "maintenanceModeStatus": false
+            },
+            "timestamp": 1798594567910,
+            "traceId": "eaa0fe42353e4a7ab51b0c01a411b136"
+          }
+        },
+        {
+          "url": "https://zkapi.zhaopin.com/zhaokao/api/site/portal/pc/cms-menu/listArticleByMenuId?menuId=f9dca1fc48e6219e8c148b5cee7fd4aa",
+          "status": 200,
+          "data": {
+            "code": 200,
+            "success": true,
+            "msg": "请求成功",
+            "data": {
+              "type": "articleDetail",
+              "detail": {
+                "id": "2221696b294c50a89cc9d7a6e757814b",
+                "siteId": "08a3eb0e95b0af0e849df877d85b6f24",
+                "title": "山西产投资本管理有限公司2026年度公开招聘公告",
+                "orderNum": 0,
+                "type": 10,
+                "content": "<p><img src=\"https://offer-oss.zhaopin.com/sz-zhaokao/png/2026/12/25/11070914593157211921/97518fff02d248f086e2f54daf729b7e.png\" title=\"1????????????2026????????(1)_01\" alt=\"1????????????2026????????(1)_01.png\"/></p>",
+                "url": "",
+                "newsTime": "2026-12-25 17:00:53",
+                "isPopup": false,
+                "jobGroup": "",
+                "status": 1,
+                "showTitle": false,
+                "showNewsTime": false,
+                "siteFileList": [
+                  {
+                    "themeId": "2221696b294c50a89cc9d7a6e757814b",
+                    "fileName": "附件1：山西产投资本管理有限公司2026年度公开招聘岗位及条件.docx",
+                    "fileUrl": "https://offer-oss.zhaopin.com/sz-zhaokao/docx/2026/12/24/10237219540215885101/3ed8ea4cae4c4b429307f05c073554b7.docx"
+                  }
+                ],
+                "createTime": "2026-12-24 11:52:07"
+              },
+              "displayStyle": 1
+            },
+            "timestamp": 1798594568020,
+            "traceId": "ac063df327fc47cb9703b91cf280eb0f"
+          }
+        }
+      ],
+      "groupIdentitySource": "https://www.shanxifh.com/publicpage?from=4&id=0&detail=4304",
+      "identityNote": "集团原页核实所属投资平台及公司名称，全资由原招聘公告明载；未取得集团该次招聘直链。",
+      "sourceAccessNote": "普通公开请求需使用原专站Origin/Referer识别站点，无登录或私有凭据。直接GET无站点标识返回490，不等于岗位失效。"
+    }
+  },
+  "limits": [
+    "只以已完整核到的原公告及岗位附件晋级；旧有效/待确认岗位不因当天未搜到或来源失败删除。",
+    "中煤本轮原正文和XLS未重新读到，沿既有原文证据保留，不谎称全部8条今日完整重核。",
+    "新2岗必须择一；已核已知截止2，不等于余5条未知期限可无限期等待。",
+    "朔州2份原DOC只下载未完成内容提取；不算新增已审岗位或排除岗位。",
+    "不同用户条件、仓库、原始数据与提交完全隔离，未联系HR、登录投递或上传个人材料。"
+  ]
+}
