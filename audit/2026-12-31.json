@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-31",
+  "repository": "peggie1/shanxi-finance-radar",
+  "purpose": "跨日截止收尾，不虚报又完成全省全量检索",
+  "triggerAtUtc": "2026-12-29T15:07:33.713Z",
+  "baselineJobsSha": "048cf5defb33e2af816893a93900c93eb5cbb321",
+  "counts": {
+    "before": 8,
+    "added": 0,
+    "changed": 0,
+    "removed": 0,
+    "after": 8,
+    "knownDeadlineNext7Days": 2,
+    "unknownDeadlines": 5
+  },
+  "completeRunCounts": {
+    "before": 6,
+    "added": 2,
+    "changed": 0,
+    "removed": 0,
+    "after": 8
+  },
+  "fullAudit": "https://github.com/peggie1/shanxi-finance-radar/blob/main/audit/2026-12-30.json",
+  "sourceRecheck": {
+    "url": "https://zkapi.zhaopin.com/zhaokao/api/site/portal/pc/site",
+    "status": 200,
+    "data": {
+      "code": 200,
+      "success": true,
+      "msg": "请求成功",
+      "data": {
+        "id": "08a3eb0e95b0af0e849df877d85b6f24",
+        "siteName": "山西产投资本管理有限公司2026年公开招聘",
+        "siteUrl": "https://sxctzb2026.zhaopin.com",
+        "siteLogo": "",
+        "siteBanner": "",
+        "seoTitle": "",
+        "seoKeywords": "",
+        "seoDescription": "",
+        "status": 1,
+        "applyLimit": 1,
+        "applyLimitRule": "{\"limitNum\":\"1\"}",
+        "functionList": [
+          20,
+          30,
+          8,
+          10
+        ],
+        "themeColor": "#2C6DFC",
+        "buttonColor": "#587cf7",
+        "menuColor": "#587cf7",
+        "columnTitleColor": "#587cf7",
+        "articleTitleColor": "#587cf7",
+        "jobNameColor": "#587cf7",
+        "siteResource": {
+          "startUsePeriod": "2026-12-24",
+          "endUsePeriod": "2027-03-24",
+          "inEndUsePeriod": true
+        },
+        "applyStart": "2026-12-25T00:00:00",
+        "applyEnd": "2026-12-31T23:59:59",
+        "inApplyStart": true,
+        "inApplyEnd": true,
+        "inApplyQuery": true,
+        "disableTime": "2027-03-24",
+        "weiCe": 0,
+        "loginMode": 2,
+        "updateLoginMode": false,
+        "moneyMode": 10,
+        "verifyFile": false,
+        "applySubmitMessage": "每位报名人员仅限选报一个岗位，确认报名正式提交后，将无法修改个人资料或更改应聘岗位，请谨慎操作。\n请确认填写的报名表信息准确无误？\n点击【确认报名】将正式提交！\n点击【返回修改】可重新填报！",
+        "applyQueryStart": "2026-12-24T00:00:00",
+        "applyQueryEnd": "2027-03-24T00:00:00",
+        "serviceHotline": "",
+        "applyCancelLimit": "[]",
+        "homePageShow": "[10,20,30]",
+        "loginType": "[1,2,3]",
+        "sysGradeType": "20",
+        "portalShowApplyStatus": "[1,2,3,6]",
+        "openApplyWishTag": 0,
+        "customText": {
+          "applyText": "报名"
+        },
+        "faqHistoryVisible": false,
+        "registrationPromptBefore": false,
+        "urgentNoticeStatus": false,
+        "maintenanceModeStatus": false
+      },
+      "timestamp": 1798684985168,
+      "traceId": "5505aa47acbd47fda13f29f77e7b166f"
+    }
+  },
+  "eligibility": "2026税务硕士；政治、学历、市区及基金资格附条件均沿原2岗，未借地理条件或默认资格审查通过",
+  "mutations": "仅updatedAt及报告audit更新，8个原岗位逐字段保持不变，未联系登录投递或上传资料"
+}
